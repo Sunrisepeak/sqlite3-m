@@ -24,8 +24,8 @@ The headers are read through the C preprocessor ($CC, or cc): declarations come 
 (only the lines of the listed headers), macros from `cc -E -dD`. A name is
 
 - exported:  `export using ::<name>;` in modules/<lib>/src/**/*.cppm;
-- mapped:    a macro defined as `<name> =` (a constant) or `<name>(` (a function) in
-             modules/<lib>/src/macros.cppm, after `export module`;
+- mapped:    a macro defined as `<name> =` (a constant), `<type> <name>(...) {` (a function)
+             or `using ...::<name>;` in modules/<lib>/src/macros.cppm, after `export module`;
 - kept:      a macro defined in include/mwrap/<lib>/macros.hpp, or named on a
              `// kept: <name> ...` line there (one it gets by including an upstream header);
 - excused:   listed under [skip] with a reason.
@@ -68,6 +68,7 @@ def library_dir(lib: str) -> Path:
     """modules/<lib> in the collection; the repository itself for a wrapper of its own."""
     inside = ROOT / "modules" / lib
     return inside if inside.is_dir() or not (ROOT / "surface.toml").is_file() else ROOT
+
 
 IDENT = re.compile(r"[A-Za-z_]\w*")
 NOISE = re.compile(r"\b(?:__extension__|__cdecl|__stdcall|__fastcall|__restrict|__inline|__inline__|"
@@ -164,7 +165,7 @@ def strip_attributes(text: str) -> str:
 
 def statements(text: str) -> list[str]:
     """Top-level declarations: split at `;` outside braces, and after a function body."""
-    out, depth, current, previous = [], 0, [], ""
+    out, depth, current = [], 0, []
     for char in text:
         current.append(char)
         if char == "{":
@@ -179,8 +180,6 @@ def statements(text: str) -> list[str]:
         elif char == ";" and depth == 0:
             out.append("".join(current))
             current = []
-        if not char.isspace():
-            previous = char
     return [s.strip() for s in out if s.strip()]
 
 
@@ -267,7 +266,9 @@ def module_side(lib: str) -> tuple[set[str], set[str], set[str]]:
     if macros.is_file():
         purview = macros.read_text(encoding="utf-8").split("export module", 1)[-1]
         mapped |= set(re.findall(r"\b(\w+)\s*=", purview))
-        mapped |= set(re.findall(r"\b(\w+)\s*\(", purview))
+        # a function definition: `<return type> <name>(<parameters>) {`, not a call inside one
+        mapped |= set(re.findall(r"^\s*(?:(?:inline|constexpr|static)\s+)*[\w:*&<> ]*?[\w*&>]\s+[*&]*(\w+)\s*\([^;{]*\)\s*(?:noexcept\s*)?\{",
+                                 purview, flags=re.M))
         mapped |= set(re.findall(r"using\s+[\w:]*::(\w+)\s*;", purview))
     kept: set[str] = set()
     side = ROOT / "include" / "mwrap" / lib / "macros.hpp"
