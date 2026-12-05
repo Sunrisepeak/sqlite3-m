@@ -1,5 +1,6 @@
 {
   "workspace": {
-    "xim:mcpp": "2026.11.23.1"
+    "xim:mcpp": "2026.11.23.1",
+    "xim:python": "3.13.12"
   }
 }

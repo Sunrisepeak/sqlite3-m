@@ -22,9 +22,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      # Python from .xlings.json; the export audit's preprocessor is the runner's cc.
+      - name: Install Xlings
+        env:
+          XLINGS_NON_INTERACTIVE: 1
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/openxlings/xlings/refs/heads/main/tools/other/quick_install.sh | bash
+          echo "$HOME/.xlings/subos/current/bin" >> "$GITHUB_PATH"
+
+      - name: Install project tools (.xlings.json)
+        env:
+          XLINGS_NON_INTERACTIVE: 1
+        run: |
+          for attempt in 1 2 3; do
+            xlings update > /dev/null 2>&1 || true
+            if xlings install; then break; fi
+            [ "$attempt" = 3 ] && exit 1
+            sleep 30
+          done
+          python3 --version
 
       - name: Release coordinate, provenance and bilingual README
         run: python3 tools/check_release.py
@@ -52,10 +68,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
       - name: Install Xlings (Linux/macOS)
         if: runner.os != 'Windows'
         run: |
@@ -78,6 +90,7 @@ jobs:
             sleep 30
           done
           mcpp --version
+          python3 --version
 
       - name: Select the toolchain
         run: |
