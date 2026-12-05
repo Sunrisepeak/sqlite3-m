@@ -12,9 +12,9 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import subprocess
 import sys
-import tempfile
 import tomllib
 from pathlib import Path
 
@@ -40,27 +40,29 @@ def main() -> int:
     names = sys.argv[1:] or sorted(p.name for p in (ROOT / "templates").iterdir() if p.is_dir())
     mcpp = os.environ.get("MCPP", "mcpp")
     for name in names:
-        with tempfile.TemporaryDirectory(prefix=f"{name}-") as directory:
-            project = Path(directory) / "quickstart"
-            render(ROOT / "templates" / name, project,
-                   {"project.name": "quickstart", "self.name": identity, "self.version": version})
-            manifest = project / "mcpp.toml"
-            lines = manifest.read_text(encoding="utf-8").splitlines()
-            matches = [i for i, line in enumerate(lines) if line.startswith(identity + " =")]
-            if len(matches) != 1:
-                print(f"{name}: the manifest must name {identity} once, unquoted", file=sys.stderr)
+        # Under target/ of this checkout, not a temporary directory: the mcpp of .xlings.json is a
+        # project-scoped shim that runs only inside this repository.
+        project = ROOT / "target" / "templates" / name / "quickstart"
+        shutil.rmtree(project, ignore_errors=True)
+        render(ROOT / "templates" / name, project,
+               {"project.name": "quickstart", "self.name": identity, "self.version": version})
+        manifest = project / "mcpp.toml"
+        lines = manifest.read_text(encoding="utf-8").splitlines()
+        matches = [i for i, line in enumerate(lines) if line.startswith(identity + " =")]
+        if len(matches) != 1:
+            print(f"{name}: the manifest must name {identity} once, unquoted", file=sys.stderr)
+            return 1
+        dependency = tomllib.loads("x = " + lines[matches[0]].split("=", 1)[1])["x"]
+        wanted = dependency if isinstance(dependency, str) else dependency.get("version")
+        if wanted != version:
+            print(f"{name}: the manifest asks for {wanted}, this checkout is {version}", file=sys.stderr)
+            return 1
+        lines[matches[0]] = f"{identity} = {{ path = {json.dumps(ROOT.as_posix())} }}"
+        manifest.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        for command in ([mcpp, "build", "--strict"], [mcpp, "run"]):
+            print(f"+ ({name}) {' '.join(command)}", flush=True)
+            if subprocess.run(command, cwd=project).returncode != 0:
                 return 1
-            dependency = tomllib.loads("x = " + lines[matches[0]].split("=", 1)[1])["x"]
-            wanted = dependency if isinstance(dependency, str) else dependency.get("version")
-            if wanted != version:
-                print(f"{name}: the manifest asks for {wanted}, this checkout is {version}", file=sys.stderr)
-                return 1
-            lines[matches[0]] = f"{identity} = {{ path = {json.dumps(ROOT.as_posix())} }}"
-            manifest.write_text("\n".join(lines) + "\n", encoding="utf-8")
-            for command in ([mcpp, "build", "--strict"], [mcpp, "run"]):
-                print(f"+ ({name}) {' '.join(command)}", flush=True)
-                if subprocess.run(command, cwd=project).returncode != 0:
-                    return 1
     return 0
 
 
