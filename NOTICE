@@ -1,0 +1,8 @@
+sqlite3-m: C++ module wrapper
+Copyright (c) 2026 Sunrisepeak
+
+The wrapper contributions are licensed under the Apache License, Version 2.0.
+Upstream code, copied interfaces and dependencies retain their original
+licenses and notices. SQLite is in the public domain; its original license
+statement and README are retained in upstream/sqlite3/. Provenance and
+checksums are recorded in upstream/documents.json.

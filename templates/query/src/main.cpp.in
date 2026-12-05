@@ -1,0 +1,24 @@
+// {{project.name}}: SQLite through import sunrisepeak.mwrap.sqlite3. The API is SQLite's own;
+// the macros (SQLITE_OK, SQLITE_ROW, ...) are constants in sunrisepeak::mwrap::sqlite3::macros.
+import std;
+import sunrisepeak.mwrap.sqlite3;
+
+using namespace sunrisepeak::mwrap::sqlite3::macros;
+
+int main() {
+    sqlite3* db = nullptr;
+    if (sqlite3_open(":memory:", &db) != SQLITE_OK) return 1;
+    sqlite3_exec(db,
+                 "CREATE TABLE lib(name TEXT, kind TEXT);"
+                 "INSERT INTO lib VALUES('zlib', 'compression'), ('lz4', 'compression'), ('cjson', 'json');",
+                 nullptr, nullptr, nullptr);
+
+    sqlite3_stmt* query = nullptr;
+    sqlite3_prepare_v2(db, "SELECT name FROM lib WHERE kind = ?1 ORDER BY name", -1, &query, nullptr);
+    sqlite3_bind_text(query, 1, "compression", -1, SQLITE_STATIC);
+    while (sqlite3_step(query) == SQLITE_ROW)
+        std::println("{}", reinterpret_cast<const char*>(sqlite3_column_text(query, 0)));
+    sqlite3_finalize(query);
+    sqlite3_close(db);
+    std::println("SQLite {}", sqlite3_libversion());
+}

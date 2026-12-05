@@ -1,0 +1,1429 @@
+// sunrisepeak.mwrap.sqlite3.macros — the macros of <sqlite3.h> as constants under their original
+// names in sunrisepeak::mwrap::sqlite3::macros (a named module cannot export a macro): result
+// codes, open flags, configuration verbs, limits, the version strings and the two destructor
+// values. <sqlite3.h> has no function-like macro, so no macro has to stay one.
+module;
+#include <sqlite3.h>
+
+namespace mwrap_sqlite3_capture {
+inline constexpr auto value_FTS5_TOKENIZE_AUX = (FTS5_TOKENIZE_AUX);
+inline constexpr auto value_FTS5_TOKENIZE_DOCUMENT = (FTS5_TOKENIZE_DOCUMENT);
+inline constexpr auto value_FTS5_TOKENIZE_PREFIX = (FTS5_TOKENIZE_PREFIX);
+inline constexpr auto value_FTS5_TOKENIZE_QUERY = (FTS5_TOKENIZE_QUERY);
+inline constexpr auto value_FTS5_TOKEN_COLOCATED = (FTS5_TOKEN_COLOCATED);
+inline constexpr auto value_SQLITE3_TEXT = (SQLITE3_TEXT);
+inline constexpr auto value_SQLITE_ABORT = (SQLITE_ABORT);
+inline constexpr auto value_SQLITE_ABORT_ROLLBACK = (SQLITE_ABORT_ROLLBACK);
+inline constexpr auto value_SQLITE_ACCESS_EXISTS = (SQLITE_ACCESS_EXISTS);
+inline constexpr auto value_SQLITE_ACCESS_READ = (SQLITE_ACCESS_READ);
+inline constexpr auto value_SQLITE_ACCESS_READWRITE = (SQLITE_ACCESS_READWRITE);
+inline constexpr auto value_SQLITE_ALTER_TABLE = (SQLITE_ALTER_TABLE);
+inline constexpr auto value_SQLITE_ANALYZE = (SQLITE_ANALYZE);
+inline constexpr auto value_SQLITE_ANY = (SQLITE_ANY);
+inline constexpr auto value_SQLITE_ATTACH = (SQLITE_ATTACH);
+inline constexpr auto value_SQLITE_AUTH = (SQLITE_AUTH);
+inline constexpr auto value_SQLITE_AUTH_USER = (SQLITE_AUTH_USER);
+inline constexpr auto value_SQLITE_BLOB = (SQLITE_BLOB);
+inline constexpr auto value_SQLITE_BUSY = (SQLITE_BUSY);
+inline constexpr auto value_SQLITE_BUSY_RECOVERY = (SQLITE_BUSY_RECOVERY);
+inline constexpr auto value_SQLITE_BUSY_SNAPSHOT = (SQLITE_BUSY_SNAPSHOT);
+inline constexpr auto value_SQLITE_BUSY_TIMEOUT = (SQLITE_BUSY_TIMEOUT);
+inline constexpr auto value_SQLITE_CANTOPEN = (SQLITE_CANTOPEN);
+inline constexpr auto value_SQLITE_CANTOPEN_CONVPATH = (SQLITE_CANTOPEN_CONVPATH);
+inline constexpr auto value_SQLITE_CANTOPEN_DIRTYWAL = (SQLITE_CANTOPEN_DIRTYWAL);
+inline constexpr auto value_SQLITE_CANTOPEN_FULLPATH = (SQLITE_CANTOPEN_FULLPATH);
+inline constexpr auto value_SQLITE_CANTOPEN_ISDIR = (SQLITE_CANTOPEN_ISDIR);
+inline constexpr auto value_SQLITE_CANTOPEN_NOTEMPDIR = (SQLITE_CANTOPEN_NOTEMPDIR);
+inline constexpr auto value_SQLITE_CANTOPEN_SYMLINK = (SQLITE_CANTOPEN_SYMLINK);
+inline constexpr auto value_SQLITE_CHECKPOINT_FULL = (SQLITE_CHECKPOINT_FULL);
+inline constexpr auto value_SQLITE_CHECKPOINT_PASSIVE = (SQLITE_CHECKPOINT_PASSIVE);
+inline constexpr auto value_SQLITE_CHECKPOINT_RESTART = (SQLITE_CHECKPOINT_RESTART);
+inline constexpr auto value_SQLITE_CHECKPOINT_TRUNCATE = (SQLITE_CHECKPOINT_TRUNCATE);
+inline constexpr auto value_SQLITE_CONFIG_COVERING_INDEX_SCAN = (SQLITE_CONFIG_COVERING_INDEX_SCAN);
+inline constexpr auto value_SQLITE_CONFIG_GETMALLOC = (SQLITE_CONFIG_GETMALLOC);
+inline constexpr auto value_SQLITE_CONFIG_GETMUTEX = (SQLITE_CONFIG_GETMUTEX);
+inline constexpr auto value_SQLITE_CONFIG_GETPCACHE = (SQLITE_CONFIG_GETPCACHE);
+inline constexpr auto value_SQLITE_CONFIG_GETPCACHE2 = (SQLITE_CONFIG_GETPCACHE2);
+inline constexpr auto value_SQLITE_CONFIG_HEAP = (SQLITE_CONFIG_HEAP);
+inline constexpr auto value_SQLITE_CONFIG_LOG = (SQLITE_CONFIG_LOG);
+inline constexpr auto value_SQLITE_CONFIG_LOOKASIDE = (SQLITE_CONFIG_LOOKASIDE);
+inline constexpr auto value_SQLITE_CONFIG_MALLOC = (SQLITE_CONFIG_MALLOC);
+inline constexpr auto value_SQLITE_CONFIG_MEMDB_MAXSIZE = (SQLITE_CONFIG_MEMDB_MAXSIZE);
+inline constexpr auto value_SQLITE_CONFIG_MEMSTATUS = (SQLITE_CONFIG_MEMSTATUS);
+inline constexpr auto value_SQLITE_CONFIG_MMAP_SIZE = (SQLITE_CONFIG_MMAP_SIZE);
+inline constexpr auto value_SQLITE_CONFIG_MULTITHREAD = (SQLITE_CONFIG_MULTITHREAD);
+inline constexpr auto value_SQLITE_CONFIG_MUTEX = (SQLITE_CONFIG_MUTEX);
+inline constexpr auto value_SQLITE_CONFIG_PAGECACHE = (SQLITE_CONFIG_PAGECACHE);
+inline constexpr auto value_SQLITE_CONFIG_PCACHE = (SQLITE_CONFIG_PCACHE);
+inline constexpr auto value_SQLITE_CONFIG_PCACHE2 = (SQLITE_CONFIG_PCACHE2);
+inline constexpr auto value_SQLITE_CONFIG_PCACHE_HDRSZ = (SQLITE_CONFIG_PCACHE_HDRSZ);
+inline constexpr auto value_SQLITE_CONFIG_PMASZ = (SQLITE_CONFIG_PMASZ);
+inline constexpr auto value_SQLITE_CONFIG_ROWID_IN_VIEW = (SQLITE_CONFIG_ROWID_IN_VIEW);
+inline constexpr auto value_SQLITE_CONFIG_SCRATCH = (SQLITE_CONFIG_SCRATCH);
+inline constexpr auto value_SQLITE_CONFIG_SERIALIZED = (SQLITE_CONFIG_SERIALIZED);
+inline constexpr auto value_SQLITE_CONFIG_SINGLETHREAD = (SQLITE_CONFIG_SINGLETHREAD);
+inline constexpr auto value_SQLITE_CONFIG_SMALL_MALLOC = (SQLITE_CONFIG_SMALL_MALLOC);
+inline constexpr auto value_SQLITE_CONFIG_SORTERREF_SIZE = (SQLITE_CONFIG_SORTERREF_SIZE);
+inline constexpr auto value_SQLITE_CONFIG_SQLLOG = (SQLITE_CONFIG_SQLLOG);
+inline constexpr auto value_SQLITE_CONFIG_STMTJRNL_SPILL = (SQLITE_CONFIG_STMTJRNL_SPILL);
+inline constexpr auto value_SQLITE_CONFIG_URI = (SQLITE_CONFIG_URI);
+inline constexpr auto value_SQLITE_CONFIG_WIN32_HEAPSIZE = (SQLITE_CONFIG_WIN32_HEAPSIZE);
+inline constexpr auto value_SQLITE_CONSTRAINT = (SQLITE_CONSTRAINT);
+inline constexpr auto value_SQLITE_CONSTRAINT_CHECK = (SQLITE_CONSTRAINT_CHECK);
+inline constexpr auto value_SQLITE_CONSTRAINT_COMMITHOOK = (SQLITE_CONSTRAINT_COMMITHOOK);
+inline constexpr auto value_SQLITE_CONSTRAINT_DATATYPE = (SQLITE_CONSTRAINT_DATATYPE);
+inline constexpr auto value_SQLITE_CONSTRAINT_FOREIGNKEY = (SQLITE_CONSTRAINT_FOREIGNKEY);
+inline constexpr auto value_SQLITE_CONSTRAINT_FUNCTION = (SQLITE_CONSTRAINT_FUNCTION);
+inline constexpr auto value_SQLITE_CONSTRAINT_NOTNULL = (SQLITE_CONSTRAINT_NOTNULL);
+inline constexpr auto value_SQLITE_CONSTRAINT_PINNED = (SQLITE_CONSTRAINT_PINNED);
+inline constexpr auto value_SQLITE_CONSTRAINT_PRIMARYKEY = (SQLITE_CONSTRAINT_PRIMARYKEY);
+inline constexpr auto value_SQLITE_CONSTRAINT_ROWID = (SQLITE_CONSTRAINT_ROWID);
+inline constexpr auto value_SQLITE_CONSTRAINT_TRIGGER = (SQLITE_CONSTRAINT_TRIGGER);
+inline constexpr auto value_SQLITE_CONSTRAINT_UNIQUE = (SQLITE_CONSTRAINT_UNIQUE);
+inline constexpr auto value_SQLITE_CONSTRAINT_VTAB = (SQLITE_CONSTRAINT_VTAB);
+inline constexpr auto value_SQLITE_COPY = (SQLITE_COPY);
+inline constexpr auto value_SQLITE_CORRUPT = (SQLITE_CORRUPT);
+inline constexpr auto value_SQLITE_CORRUPT_INDEX = (SQLITE_CORRUPT_INDEX);
+inline constexpr auto value_SQLITE_CORRUPT_SEQUENCE = (SQLITE_CORRUPT_SEQUENCE);
+inline constexpr auto value_SQLITE_CORRUPT_VTAB = (SQLITE_CORRUPT_VTAB);
+inline constexpr auto value_SQLITE_CREATE_INDEX = (SQLITE_CREATE_INDEX);
+inline constexpr auto value_SQLITE_CREATE_TABLE = (SQLITE_CREATE_TABLE);
+inline constexpr auto value_SQLITE_CREATE_TEMP_INDEX = (SQLITE_CREATE_TEMP_INDEX);
+inline constexpr auto value_SQLITE_CREATE_TEMP_TABLE = (SQLITE_CREATE_TEMP_TABLE);
+inline constexpr auto value_SQLITE_CREATE_TEMP_TRIGGER = (SQLITE_CREATE_TEMP_TRIGGER);
+inline constexpr auto value_SQLITE_CREATE_TEMP_VIEW = (SQLITE_CREATE_TEMP_VIEW);
+inline constexpr auto value_SQLITE_CREATE_TRIGGER = (SQLITE_CREATE_TRIGGER);
+inline constexpr auto value_SQLITE_CREATE_VIEW = (SQLITE_CREATE_VIEW);
+inline constexpr auto value_SQLITE_CREATE_VTABLE = (SQLITE_CREATE_VTABLE);
+inline constexpr auto value_SQLITE_DBCONFIG_DEFENSIVE = (SQLITE_DBCONFIG_DEFENSIVE);
+inline constexpr auto value_SQLITE_DBCONFIG_DQS_DDL = (SQLITE_DBCONFIG_DQS_DDL);
+inline constexpr auto value_SQLITE_DBCONFIG_DQS_DML = (SQLITE_DBCONFIG_DQS_DML);
+inline constexpr auto value_SQLITE_DBCONFIG_ENABLE_FKEY = (SQLITE_DBCONFIG_ENABLE_FKEY);
+inline constexpr auto value_SQLITE_DBCONFIG_ENABLE_FTS3_TOKENIZER = (SQLITE_DBCONFIG_ENABLE_FTS3_TOKENIZER);
+inline constexpr auto value_SQLITE_DBCONFIG_ENABLE_LOAD_EXTENSION = (SQLITE_DBCONFIG_ENABLE_LOAD_EXTENSION);
+inline constexpr auto value_SQLITE_DBCONFIG_ENABLE_QPSG = (SQLITE_DBCONFIG_ENABLE_QPSG);
+inline constexpr auto value_SQLITE_DBCONFIG_ENABLE_TRIGGER = (SQLITE_DBCONFIG_ENABLE_TRIGGER);
+inline constexpr auto value_SQLITE_DBCONFIG_ENABLE_VIEW = (SQLITE_DBCONFIG_ENABLE_VIEW);
+inline constexpr auto value_SQLITE_DBCONFIG_LEGACY_ALTER_TABLE = (SQLITE_DBCONFIG_LEGACY_ALTER_TABLE);
+inline constexpr auto value_SQLITE_DBCONFIG_LEGACY_FILE_FORMAT = (SQLITE_DBCONFIG_LEGACY_FILE_FORMAT);
+inline constexpr auto value_SQLITE_DBCONFIG_LOOKASIDE = (SQLITE_DBCONFIG_LOOKASIDE);
+inline constexpr auto value_SQLITE_DBCONFIG_MAINDBNAME = (SQLITE_DBCONFIG_MAINDBNAME);
+inline constexpr auto value_SQLITE_DBCONFIG_MAX = (SQLITE_DBCONFIG_MAX);
+inline constexpr auto value_SQLITE_DBCONFIG_NO_CKPT_ON_CLOSE = (SQLITE_DBCONFIG_NO_CKPT_ON_CLOSE);
+inline constexpr auto value_SQLITE_DBCONFIG_RESET_DATABASE = (SQLITE_DBCONFIG_RESET_DATABASE);
+inline constexpr auto value_SQLITE_DBCONFIG_REVERSE_SCANORDER = (SQLITE_DBCONFIG_REVERSE_SCANORDER);
+inline constexpr auto value_SQLITE_DBCONFIG_STMT_SCANSTATUS = (SQLITE_DBCONFIG_STMT_SCANSTATUS);
+inline constexpr auto value_SQLITE_DBCONFIG_TRIGGER_EQP = (SQLITE_DBCONFIG_TRIGGER_EQP);
+inline constexpr auto value_SQLITE_DBCONFIG_TRUSTED_SCHEMA = (SQLITE_DBCONFIG_TRUSTED_SCHEMA);
+inline constexpr auto value_SQLITE_DBCONFIG_WRITABLE_SCHEMA = (SQLITE_DBCONFIG_WRITABLE_SCHEMA);
+inline constexpr auto value_SQLITE_DBSTATUS_CACHE_HIT = (SQLITE_DBSTATUS_CACHE_HIT);
+inline constexpr auto value_SQLITE_DBSTATUS_CACHE_MISS = (SQLITE_DBSTATUS_CACHE_MISS);
+inline constexpr auto value_SQLITE_DBSTATUS_CACHE_SPILL = (SQLITE_DBSTATUS_CACHE_SPILL);
+inline constexpr auto value_SQLITE_DBSTATUS_CACHE_USED = (SQLITE_DBSTATUS_CACHE_USED);
+inline constexpr auto value_SQLITE_DBSTATUS_CACHE_USED_SHARED = (SQLITE_DBSTATUS_CACHE_USED_SHARED);
+inline constexpr auto value_SQLITE_DBSTATUS_CACHE_WRITE = (SQLITE_DBSTATUS_CACHE_WRITE);
+inline constexpr auto value_SQLITE_DBSTATUS_DEFERRED_FKS = (SQLITE_DBSTATUS_DEFERRED_FKS);
+inline constexpr auto value_SQLITE_DBSTATUS_LOOKASIDE_HIT = (SQLITE_DBSTATUS_LOOKASIDE_HIT);
+inline constexpr auto value_SQLITE_DBSTATUS_LOOKASIDE_MISS_FULL = (SQLITE_DBSTATUS_LOOKASIDE_MISS_FULL);
+inline constexpr auto value_SQLITE_DBSTATUS_LOOKASIDE_MISS_SIZE = (SQLITE_DBSTATUS_LOOKASIDE_MISS_SIZE);
+inline constexpr auto value_SQLITE_DBSTATUS_LOOKASIDE_USED = (SQLITE_DBSTATUS_LOOKASIDE_USED);
+inline constexpr auto value_SQLITE_DBSTATUS_MAX = (SQLITE_DBSTATUS_MAX);
+inline constexpr auto value_SQLITE_DBSTATUS_SCHEMA_USED = (SQLITE_DBSTATUS_SCHEMA_USED);
+inline constexpr auto value_SQLITE_DBSTATUS_STMT_USED = (SQLITE_DBSTATUS_STMT_USED);
+inline constexpr auto value_SQLITE_DELETE = (SQLITE_DELETE);
+inline constexpr auto value_SQLITE_DENY = (SQLITE_DENY);
+inline constexpr auto value_SQLITE_DESERIALIZE_FREEONCLOSE = (SQLITE_DESERIALIZE_FREEONCLOSE);
+inline constexpr auto value_SQLITE_DESERIALIZE_READONLY = (SQLITE_DESERIALIZE_READONLY);
+inline constexpr auto value_SQLITE_DESERIALIZE_RESIZEABLE = (SQLITE_DESERIALIZE_RESIZEABLE);
+inline constexpr auto value_SQLITE_DETACH = (SQLITE_DETACH);
+inline constexpr auto value_SQLITE_DETERMINISTIC = (SQLITE_DETERMINISTIC);
+inline constexpr auto value_SQLITE_DIRECTONLY = (SQLITE_DIRECTONLY);
+inline constexpr auto value_SQLITE_DONE = (SQLITE_DONE);
+inline constexpr auto value_SQLITE_DROP_INDEX = (SQLITE_DROP_INDEX);
+inline constexpr auto value_SQLITE_DROP_TABLE = (SQLITE_DROP_TABLE);
+inline constexpr auto value_SQLITE_DROP_TEMP_INDEX = (SQLITE_DROP_TEMP_INDEX);
+inline constexpr auto value_SQLITE_DROP_TEMP_TABLE = (SQLITE_DROP_TEMP_TABLE);
+inline constexpr auto value_SQLITE_DROP_TEMP_TRIGGER = (SQLITE_DROP_TEMP_TRIGGER);
+inline constexpr auto value_SQLITE_DROP_TEMP_VIEW = (SQLITE_DROP_TEMP_VIEW);
+inline constexpr auto value_SQLITE_DROP_TRIGGER = (SQLITE_DROP_TRIGGER);
+inline constexpr auto value_SQLITE_DROP_VIEW = (SQLITE_DROP_VIEW);
+inline constexpr auto value_SQLITE_DROP_VTABLE = (SQLITE_DROP_VTABLE);
+inline constexpr auto value_SQLITE_EMPTY = (SQLITE_EMPTY);
+inline constexpr auto value_SQLITE_ERROR = (SQLITE_ERROR);
+inline constexpr auto value_SQLITE_ERROR_MISSING_COLLSEQ = (SQLITE_ERROR_MISSING_COLLSEQ);
+inline constexpr auto value_SQLITE_ERROR_RETRY = (SQLITE_ERROR_RETRY);
+inline constexpr auto value_SQLITE_ERROR_SNAPSHOT = (SQLITE_ERROR_SNAPSHOT);
+inline constexpr auto value_SQLITE_FAIL = (SQLITE_FAIL);
+inline constexpr auto value_SQLITE_FCNTL_BEGIN_ATOMIC_WRITE = (SQLITE_FCNTL_BEGIN_ATOMIC_WRITE);
+inline constexpr auto value_SQLITE_FCNTL_BUSYHANDLER = (SQLITE_FCNTL_BUSYHANDLER);
+inline constexpr auto value_SQLITE_FCNTL_CHUNK_SIZE = (SQLITE_FCNTL_CHUNK_SIZE);
+inline constexpr auto value_SQLITE_FCNTL_CKPT_DONE = (SQLITE_FCNTL_CKPT_DONE);
+inline constexpr auto value_SQLITE_FCNTL_CKPT_START = (SQLITE_FCNTL_CKPT_START);
+inline constexpr auto value_SQLITE_FCNTL_CKSM_FILE = (SQLITE_FCNTL_CKSM_FILE);
+inline constexpr auto value_SQLITE_FCNTL_COMMIT_ATOMIC_WRITE = (SQLITE_FCNTL_COMMIT_ATOMIC_WRITE);
+inline constexpr auto value_SQLITE_FCNTL_COMMIT_PHASETWO = (SQLITE_FCNTL_COMMIT_PHASETWO);
+inline constexpr auto value_SQLITE_FCNTL_DATA_VERSION = (SQLITE_FCNTL_DATA_VERSION);
+inline constexpr auto value_SQLITE_FCNTL_EXTERNAL_READER = (SQLITE_FCNTL_EXTERNAL_READER);
+inline constexpr auto value_SQLITE_FCNTL_FILE_POINTER = (SQLITE_FCNTL_FILE_POINTER);
+inline constexpr auto value_SQLITE_FCNTL_GET_LOCKPROXYFILE = (SQLITE_FCNTL_GET_LOCKPROXYFILE);
+inline constexpr auto value_SQLITE_FCNTL_HAS_MOVED = (SQLITE_FCNTL_HAS_MOVED);
+inline constexpr auto value_SQLITE_FCNTL_JOURNAL_POINTER = (SQLITE_FCNTL_JOURNAL_POINTER);
+inline constexpr auto value_SQLITE_FCNTL_LAST_ERRNO = (SQLITE_FCNTL_LAST_ERRNO);
+inline constexpr auto value_SQLITE_FCNTL_LOCKSTATE = (SQLITE_FCNTL_LOCKSTATE);
+inline constexpr auto value_SQLITE_FCNTL_LOCK_TIMEOUT = (SQLITE_FCNTL_LOCK_TIMEOUT);
+inline constexpr auto value_SQLITE_FCNTL_MMAP_SIZE = (SQLITE_FCNTL_MMAP_SIZE);
+inline constexpr auto value_SQLITE_FCNTL_OVERWRITE = (SQLITE_FCNTL_OVERWRITE);
+inline constexpr auto value_SQLITE_FCNTL_PDB = (SQLITE_FCNTL_PDB);
+inline constexpr auto value_SQLITE_FCNTL_PERSIST_WAL = (SQLITE_FCNTL_PERSIST_WAL);
+inline constexpr auto value_SQLITE_FCNTL_POWERSAFE_OVERWRITE = (SQLITE_FCNTL_POWERSAFE_OVERWRITE);
+inline constexpr auto value_SQLITE_FCNTL_PRAGMA = (SQLITE_FCNTL_PRAGMA);
+inline constexpr auto value_SQLITE_FCNTL_RBU = (SQLITE_FCNTL_RBU);
+inline constexpr auto value_SQLITE_FCNTL_RESERVE_BYTES = (SQLITE_FCNTL_RESERVE_BYTES);
+inline constexpr auto value_SQLITE_FCNTL_RESET_CACHE = (SQLITE_FCNTL_RESET_CACHE);
+inline constexpr auto value_SQLITE_FCNTL_ROLLBACK_ATOMIC_WRITE = (SQLITE_FCNTL_ROLLBACK_ATOMIC_WRITE);
+inline constexpr auto value_SQLITE_FCNTL_SET_LOCKPROXYFILE = (SQLITE_FCNTL_SET_LOCKPROXYFILE);
+inline constexpr auto value_SQLITE_FCNTL_SIZE_HINT = (SQLITE_FCNTL_SIZE_HINT);
+inline constexpr auto value_SQLITE_FCNTL_SIZE_LIMIT = (SQLITE_FCNTL_SIZE_LIMIT);
+inline constexpr auto value_SQLITE_FCNTL_SYNC = (SQLITE_FCNTL_SYNC);
+inline constexpr auto value_SQLITE_FCNTL_SYNC_OMITTED = (SQLITE_FCNTL_SYNC_OMITTED);
+inline constexpr auto value_SQLITE_FCNTL_TEMPFILENAME = (SQLITE_FCNTL_TEMPFILENAME);
+inline constexpr auto value_SQLITE_FCNTL_TRACE = (SQLITE_FCNTL_TRACE);
+inline constexpr auto value_SQLITE_FCNTL_VFSNAME = (SQLITE_FCNTL_VFSNAME);
+inline constexpr auto value_SQLITE_FCNTL_VFS_POINTER = (SQLITE_FCNTL_VFS_POINTER);
+inline constexpr auto value_SQLITE_FCNTL_WAL_BLOCK = (SQLITE_FCNTL_WAL_BLOCK);
+inline constexpr auto value_SQLITE_FCNTL_WIN32_AV_RETRY = (SQLITE_FCNTL_WIN32_AV_RETRY);
+inline constexpr auto value_SQLITE_FCNTL_WIN32_GET_HANDLE = (SQLITE_FCNTL_WIN32_GET_HANDLE);
+inline constexpr auto value_SQLITE_FCNTL_WIN32_SET_HANDLE = (SQLITE_FCNTL_WIN32_SET_HANDLE);
+inline constexpr auto value_SQLITE_FCNTL_ZIPVFS = (SQLITE_FCNTL_ZIPVFS);
+inline constexpr auto value_SQLITE_FLOAT = (SQLITE_FLOAT);
+inline constexpr auto value_SQLITE_FORMAT = (SQLITE_FORMAT);
+inline constexpr auto value_SQLITE_FULL = (SQLITE_FULL);
+inline constexpr auto value_SQLITE_FUNCTION = (SQLITE_FUNCTION);
+inline constexpr auto value_SQLITE_GET_LOCKPROXYFILE = (SQLITE_GET_LOCKPROXYFILE);
+inline constexpr auto value_SQLITE_IGNORE = (SQLITE_IGNORE);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_EQ = (SQLITE_INDEX_CONSTRAINT_EQ);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_FUNCTION = (SQLITE_INDEX_CONSTRAINT_FUNCTION);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_GE = (SQLITE_INDEX_CONSTRAINT_GE);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_GLOB = (SQLITE_INDEX_CONSTRAINT_GLOB);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_GT = (SQLITE_INDEX_CONSTRAINT_GT);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_IS = (SQLITE_INDEX_CONSTRAINT_IS);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_ISNOT = (SQLITE_INDEX_CONSTRAINT_ISNOT);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_ISNOTNULL = (SQLITE_INDEX_CONSTRAINT_ISNOTNULL);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_ISNULL = (SQLITE_INDEX_CONSTRAINT_ISNULL);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_LE = (SQLITE_INDEX_CONSTRAINT_LE);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_LIKE = (SQLITE_INDEX_CONSTRAINT_LIKE);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_LIMIT = (SQLITE_INDEX_CONSTRAINT_LIMIT);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_LT = (SQLITE_INDEX_CONSTRAINT_LT);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_MATCH = (SQLITE_INDEX_CONSTRAINT_MATCH);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_NE = (SQLITE_INDEX_CONSTRAINT_NE);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_OFFSET = (SQLITE_INDEX_CONSTRAINT_OFFSET);
+inline constexpr auto value_SQLITE_INDEX_CONSTRAINT_REGEXP = (SQLITE_INDEX_CONSTRAINT_REGEXP);
+inline constexpr auto value_SQLITE_INDEX_SCAN_UNIQUE = (SQLITE_INDEX_SCAN_UNIQUE);
+inline constexpr auto value_SQLITE_INNOCUOUS = (SQLITE_INNOCUOUS);
+inline constexpr auto value_SQLITE_INSERT = (SQLITE_INSERT);
+inline constexpr auto value_SQLITE_INTEGER = (SQLITE_INTEGER);
+inline constexpr auto value_SQLITE_INTERNAL = (SQLITE_INTERNAL);
+inline constexpr auto value_SQLITE_INTERRUPT = (SQLITE_INTERRUPT);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC = (SQLITE_IOCAP_ATOMIC);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC16K = (SQLITE_IOCAP_ATOMIC16K);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC1K = (SQLITE_IOCAP_ATOMIC1K);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC2K = (SQLITE_IOCAP_ATOMIC2K);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC32K = (SQLITE_IOCAP_ATOMIC32K);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC4K = (SQLITE_IOCAP_ATOMIC4K);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC512 = (SQLITE_IOCAP_ATOMIC512);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC64K = (SQLITE_IOCAP_ATOMIC64K);
+inline constexpr auto value_SQLITE_IOCAP_ATOMIC8K = (SQLITE_IOCAP_ATOMIC8K);
+inline constexpr auto value_SQLITE_IOCAP_BATCH_ATOMIC = (SQLITE_IOCAP_BATCH_ATOMIC);
+inline constexpr auto value_SQLITE_IOCAP_IMMUTABLE = (SQLITE_IOCAP_IMMUTABLE);
+inline constexpr auto value_SQLITE_IOCAP_POWERSAFE_OVERWRITE = (SQLITE_IOCAP_POWERSAFE_OVERWRITE);
+inline constexpr auto value_SQLITE_IOCAP_SAFE_APPEND = (SQLITE_IOCAP_SAFE_APPEND);
+inline constexpr auto value_SQLITE_IOCAP_SEQUENTIAL = (SQLITE_IOCAP_SEQUENTIAL);
+inline constexpr auto value_SQLITE_IOCAP_UNDELETABLE_WHEN_OPEN = (SQLITE_IOCAP_UNDELETABLE_WHEN_OPEN);
+inline constexpr auto value_SQLITE_IOERR = (SQLITE_IOERR);
+inline constexpr auto value_SQLITE_IOERR_ACCESS = (SQLITE_IOERR_ACCESS);
+inline constexpr auto value_SQLITE_IOERR_AUTH = (SQLITE_IOERR_AUTH);
+inline constexpr auto value_SQLITE_IOERR_BEGIN_ATOMIC = (SQLITE_IOERR_BEGIN_ATOMIC);
+inline constexpr auto value_SQLITE_IOERR_BLOCKED = (SQLITE_IOERR_BLOCKED);
+inline constexpr auto value_SQLITE_IOERR_CHECKRESERVEDLOCK = (SQLITE_IOERR_CHECKRESERVEDLOCK);
+inline constexpr auto value_SQLITE_IOERR_CLOSE = (SQLITE_IOERR_CLOSE);
+inline constexpr auto value_SQLITE_IOERR_COMMIT_ATOMIC = (SQLITE_IOERR_COMMIT_ATOMIC);
+inline constexpr auto value_SQLITE_IOERR_CONVPATH = (SQLITE_IOERR_CONVPATH);
+inline constexpr auto value_SQLITE_IOERR_CORRUPTFS = (SQLITE_IOERR_CORRUPTFS);
+inline constexpr auto value_SQLITE_IOERR_DATA = (SQLITE_IOERR_DATA);
+inline constexpr auto value_SQLITE_IOERR_DELETE = (SQLITE_IOERR_DELETE);
+inline constexpr auto value_SQLITE_IOERR_DELETE_NOENT = (SQLITE_IOERR_DELETE_NOENT);
+inline constexpr auto value_SQLITE_IOERR_DIR_CLOSE = (SQLITE_IOERR_DIR_CLOSE);
+inline constexpr auto value_SQLITE_IOERR_DIR_FSYNC = (SQLITE_IOERR_DIR_FSYNC);
+inline constexpr auto value_SQLITE_IOERR_FSTAT = (SQLITE_IOERR_FSTAT);
+inline constexpr auto value_SQLITE_IOERR_FSYNC = (SQLITE_IOERR_FSYNC);
+inline constexpr auto value_SQLITE_IOERR_GETTEMPPATH = (SQLITE_IOERR_GETTEMPPATH);
+inline constexpr auto value_SQLITE_IOERR_IN_PAGE = (SQLITE_IOERR_IN_PAGE);
+inline constexpr auto value_SQLITE_IOERR_LOCK = (SQLITE_IOERR_LOCK);
+inline constexpr auto value_SQLITE_IOERR_MMAP = (SQLITE_IOERR_MMAP);
+inline constexpr auto value_SQLITE_IOERR_NOMEM = (SQLITE_IOERR_NOMEM);
+inline constexpr auto value_SQLITE_IOERR_RDLOCK = (SQLITE_IOERR_RDLOCK);
+inline constexpr auto value_SQLITE_IOERR_READ = (SQLITE_IOERR_READ);
+inline constexpr auto value_SQLITE_IOERR_ROLLBACK_ATOMIC = (SQLITE_IOERR_ROLLBACK_ATOMIC);
+inline constexpr auto value_SQLITE_IOERR_SEEK = (SQLITE_IOERR_SEEK);
+inline constexpr auto value_SQLITE_IOERR_SHMLOCK = (SQLITE_IOERR_SHMLOCK);
+inline constexpr auto value_SQLITE_IOERR_SHMMAP = (SQLITE_IOERR_SHMMAP);
+inline constexpr auto value_SQLITE_IOERR_SHMOPEN = (SQLITE_IOERR_SHMOPEN);
+inline constexpr auto value_SQLITE_IOERR_SHMSIZE = (SQLITE_IOERR_SHMSIZE);
+inline constexpr auto value_SQLITE_IOERR_SHORT_READ = (SQLITE_IOERR_SHORT_READ);
+inline constexpr auto value_SQLITE_IOERR_TRUNCATE = (SQLITE_IOERR_TRUNCATE);
+inline constexpr auto value_SQLITE_IOERR_UNLOCK = (SQLITE_IOERR_UNLOCK);
+inline constexpr auto value_SQLITE_IOERR_VNODE = (SQLITE_IOERR_VNODE);
+inline constexpr auto value_SQLITE_IOERR_WRITE = (SQLITE_IOERR_WRITE);
+inline constexpr auto value_SQLITE_LAST_ERRNO = (SQLITE_LAST_ERRNO);
+inline constexpr auto value_SQLITE_LIMIT_ATTACHED = (SQLITE_LIMIT_ATTACHED);
+inline constexpr auto value_SQLITE_LIMIT_COLUMN = (SQLITE_LIMIT_COLUMN);
+inline constexpr auto value_SQLITE_LIMIT_COMPOUND_SELECT = (SQLITE_LIMIT_COMPOUND_SELECT);
+inline constexpr auto value_SQLITE_LIMIT_EXPR_DEPTH = (SQLITE_LIMIT_EXPR_DEPTH);
+inline constexpr auto value_SQLITE_LIMIT_FUNCTION_ARG = (SQLITE_LIMIT_FUNCTION_ARG);
+inline constexpr auto value_SQLITE_LIMIT_LENGTH = (SQLITE_LIMIT_LENGTH);
+inline constexpr auto value_SQLITE_LIMIT_LIKE_PATTERN_LENGTH = (SQLITE_LIMIT_LIKE_PATTERN_LENGTH);
+inline constexpr auto value_SQLITE_LIMIT_SQL_LENGTH = (SQLITE_LIMIT_SQL_LENGTH);
+inline constexpr auto value_SQLITE_LIMIT_TRIGGER_DEPTH = (SQLITE_LIMIT_TRIGGER_DEPTH);
+inline constexpr auto value_SQLITE_LIMIT_VARIABLE_NUMBER = (SQLITE_LIMIT_VARIABLE_NUMBER);
+inline constexpr auto value_SQLITE_LIMIT_VDBE_OP = (SQLITE_LIMIT_VDBE_OP);
+inline constexpr auto value_SQLITE_LIMIT_WORKER_THREADS = (SQLITE_LIMIT_WORKER_THREADS);
+inline constexpr auto value_SQLITE_LOCKED = (SQLITE_LOCKED);
+inline constexpr auto value_SQLITE_LOCKED_SHAREDCACHE = (SQLITE_LOCKED_SHAREDCACHE);
+inline constexpr auto value_SQLITE_LOCKED_VTAB = (SQLITE_LOCKED_VTAB);
+inline constexpr auto value_SQLITE_LOCK_EXCLUSIVE = (SQLITE_LOCK_EXCLUSIVE);
+inline constexpr auto value_SQLITE_LOCK_NONE = (SQLITE_LOCK_NONE);
+inline constexpr auto value_SQLITE_LOCK_PENDING = (SQLITE_LOCK_PENDING);
+inline constexpr auto value_SQLITE_LOCK_RESERVED = (SQLITE_LOCK_RESERVED);
+inline constexpr auto value_SQLITE_LOCK_SHARED = (SQLITE_LOCK_SHARED);
+inline constexpr auto value_SQLITE_MISMATCH = (SQLITE_MISMATCH);
+inline constexpr auto value_SQLITE_MISUSE = (SQLITE_MISUSE);
+inline constexpr auto value_SQLITE_MUTEX_FAST = (SQLITE_MUTEX_FAST);
+inline constexpr auto value_SQLITE_MUTEX_RECURSIVE = (SQLITE_MUTEX_RECURSIVE);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_APP1 = (SQLITE_MUTEX_STATIC_APP1);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_APP2 = (SQLITE_MUTEX_STATIC_APP2);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_APP3 = (SQLITE_MUTEX_STATIC_APP3);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_LRU = (SQLITE_MUTEX_STATIC_LRU);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_LRU2 = (SQLITE_MUTEX_STATIC_LRU2);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_MAIN = (SQLITE_MUTEX_STATIC_MAIN);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_MASTER = (SQLITE_MUTEX_STATIC_MASTER);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_MEM = (SQLITE_MUTEX_STATIC_MEM);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_MEM2 = (SQLITE_MUTEX_STATIC_MEM2);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_OPEN = (SQLITE_MUTEX_STATIC_OPEN);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_PMEM = (SQLITE_MUTEX_STATIC_PMEM);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_PRNG = (SQLITE_MUTEX_STATIC_PRNG);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_VFS1 = (SQLITE_MUTEX_STATIC_VFS1);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_VFS2 = (SQLITE_MUTEX_STATIC_VFS2);
+inline constexpr auto value_SQLITE_MUTEX_STATIC_VFS3 = (SQLITE_MUTEX_STATIC_VFS3);
+inline constexpr auto value_SQLITE_NOLFS = (SQLITE_NOLFS);
+inline constexpr auto value_SQLITE_NOMEM = (SQLITE_NOMEM);
+inline constexpr auto value_SQLITE_NOTADB = (SQLITE_NOTADB);
+inline constexpr auto value_SQLITE_NOTFOUND = (SQLITE_NOTFOUND);
+inline constexpr auto value_SQLITE_NOTICE = (SQLITE_NOTICE);
+inline constexpr auto value_SQLITE_NOTICE_RBU = (SQLITE_NOTICE_RBU);
+inline constexpr auto value_SQLITE_NOTICE_RECOVER_ROLLBACK = (SQLITE_NOTICE_RECOVER_ROLLBACK);
+inline constexpr auto value_SQLITE_NOTICE_RECOVER_WAL = (SQLITE_NOTICE_RECOVER_WAL);
+inline constexpr auto value_SQLITE_NULL = (SQLITE_NULL);
+inline constexpr auto value_SQLITE_OK = (SQLITE_OK);
+inline constexpr auto value_SQLITE_OK_LOAD_PERMANENTLY = (SQLITE_OK_LOAD_PERMANENTLY);
+inline constexpr auto value_SQLITE_OK_SYMLINK = (SQLITE_OK_SYMLINK);
+inline constexpr auto value_SQLITE_OPEN_AUTOPROXY = (SQLITE_OPEN_AUTOPROXY);
+inline constexpr auto value_SQLITE_OPEN_CREATE = (SQLITE_OPEN_CREATE);
+inline constexpr auto value_SQLITE_OPEN_DELETEONCLOSE = (SQLITE_OPEN_DELETEONCLOSE);
+inline constexpr auto value_SQLITE_OPEN_EXCLUSIVE = (SQLITE_OPEN_EXCLUSIVE);
+inline constexpr auto value_SQLITE_OPEN_EXRESCODE = (SQLITE_OPEN_EXRESCODE);
+inline constexpr auto value_SQLITE_OPEN_FULLMUTEX = (SQLITE_OPEN_FULLMUTEX);
+inline constexpr auto value_SQLITE_OPEN_MAIN_DB = (SQLITE_OPEN_MAIN_DB);
+inline constexpr auto value_SQLITE_OPEN_MAIN_JOURNAL = (SQLITE_OPEN_MAIN_JOURNAL);
+inline constexpr auto value_SQLITE_OPEN_MASTER_JOURNAL = (SQLITE_OPEN_MASTER_JOURNAL);
+inline constexpr auto value_SQLITE_OPEN_MEMORY = (SQLITE_OPEN_MEMORY);
+inline constexpr auto value_SQLITE_OPEN_NOFOLLOW = (SQLITE_OPEN_NOFOLLOW);
+inline constexpr auto value_SQLITE_OPEN_NOMUTEX = (SQLITE_OPEN_NOMUTEX);
+inline constexpr auto value_SQLITE_OPEN_PRIVATECACHE = (SQLITE_OPEN_PRIVATECACHE);
+inline constexpr auto value_SQLITE_OPEN_READONLY = (SQLITE_OPEN_READONLY);
+inline constexpr auto value_SQLITE_OPEN_READWRITE = (SQLITE_OPEN_READWRITE);
+inline constexpr auto value_SQLITE_OPEN_SHAREDCACHE = (SQLITE_OPEN_SHAREDCACHE);
+inline constexpr auto value_SQLITE_OPEN_SUBJOURNAL = (SQLITE_OPEN_SUBJOURNAL);
+inline constexpr auto value_SQLITE_OPEN_SUPER_JOURNAL = (SQLITE_OPEN_SUPER_JOURNAL);
+inline constexpr auto value_SQLITE_OPEN_TEMP_DB = (SQLITE_OPEN_TEMP_DB);
+inline constexpr auto value_SQLITE_OPEN_TEMP_JOURNAL = (SQLITE_OPEN_TEMP_JOURNAL);
+inline constexpr auto value_SQLITE_OPEN_TRANSIENT_DB = (SQLITE_OPEN_TRANSIENT_DB);
+inline constexpr auto value_SQLITE_OPEN_URI = (SQLITE_OPEN_URI);
+inline constexpr auto value_SQLITE_OPEN_WAL = (SQLITE_OPEN_WAL);
+inline constexpr auto value_SQLITE_PERM = (SQLITE_PERM);
+inline constexpr auto value_SQLITE_PRAGMA = (SQLITE_PRAGMA);
+inline constexpr auto value_SQLITE_PREPARE_NORMALIZE = (SQLITE_PREPARE_NORMALIZE);
+inline constexpr auto value_SQLITE_PREPARE_NO_VTAB = (SQLITE_PREPARE_NO_VTAB);
+inline constexpr auto value_SQLITE_PREPARE_PERSISTENT = (SQLITE_PREPARE_PERSISTENT);
+inline constexpr auto value_SQLITE_PROTOCOL = (SQLITE_PROTOCOL);
+inline constexpr auto value_SQLITE_RANGE = (SQLITE_RANGE);
+inline constexpr auto value_SQLITE_READ = (SQLITE_READ);
+inline constexpr auto value_SQLITE_READONLY = (SQLITE_READONLY);
+inline constexpr auto value_SQLITE_READONLY_CANTINIT = (SQLITE_READONLY_CANTINIT);
+inline constexpr auto value_SQLITE_READONLY_CANTLOCK = (SQLITE_READONLY_CANTLOCK);
+inline constexpr auto value_SQLITE_READONLY_DBMOVED = (SQLITE_READONLY_DBMOVED);
+inline constexpr auto value_SQLITE_READONLY_DIRECTORY = (SQLITE_READONLY_DIRECTORY);
+inline constexpr auto value_SQLITE_READONLY_RECOVERY = (SQLITE_READONLY_RECOVERY);
+inline constexpr auto value_SQLITE_READONLY_ROLLBACK = (SQLITE_READONLY_ROLLBACK);
+inline constexpr auto value_SQLITE_RECURSIVE = (SQLITE_RECURSIVE);
+inline constexpr auto value_SQLITE_REINDEX = (SQLITE_REINDEX);
+inline constexpr auto value_SQLITE_REPLACE = (SQLITE_REPLACE);
+inline constexpr auto value_SQLITE_RESULT_SUBTYPE = (SQLITE_RESULT_SUBTYPE);
+inline constexpr auto value_SQLITE_ROLLBACK = (SQLITE_ROLLBACK);
+inline constexpr auto value_SQLITE_ROW = (SQLITE_ROW);
+inline constexpr auto value_SQLITE_SAVEPOINT = (SQLITE_SAVEPOINT);
+inline constexpr auto value_SQLITE_SCANSTAT_COMPLEX = (SQLITE_SCANSTAT_COMPLEX);
+inline constexpr auto value_SQLITE_SCANSTAT_EST = (SQLITE_SCANSTAT_EST);
+inline constexpr auto value_SQLITE_SCANSTAT_EXPLAIN = (SQLITE_SCANSTAT_EXPLAIN);
+inline constexpr auto value_SQLITE_SCANSTAT_NAME = (SQLITE_SCANSTAT_NAME);
+inline constexpr auto value_SQLITE_SCANSTAT_NCYCLE = (SQLITE_SCANSTAT_NCYCLE);
+inline constexpr auto value_SQLITE_SCANSTAT_NLOOP = (SQLITE_SCANSTAT_NLOOP);
+inline constexpr auto value_SQLITE_SCANSTAT_NVISIT = (SQLITE_SCANSTAT_NVISIT);
+inline constexpr auto value_SQLITE_SCANSTAT_PARENTID = (SQLITE_SCANSTAT_PARENTID);
+inline constexpr auto value_SQLITE_SCANSTAT_SELECTID = (SQLITE_SCANSTAT_SELECTID);
+inline constexpr auto value_SQLITE_SCHEMA = (SQLITE_SCHEMA);
+inline constexpr auto value_SQLITE_SELECT = (SQLITE_SELECT);
+inline constexpr auto value_SQLITE_SERIALIZE_NOCOPY = (SQLITE_SERIALIZE_NOCOPY);
+inline constexpr auto value_SQLITE_SET_LOCKPROXYFILE = (SQLITE_SET_LOCKPROXYFILE);
+inline constexpr auto value_SQLITE_SHM_EXCLUSIVE = (SQLITE_SHM_EXCLUSIVE);
+inline constexpr auto value_SQLITE_SHM_LOCK = (SQLITE_SHM_LOCK);
+inline constexpr auto value_SQLITE_SHM_NLOCK = (SQLITE_SHM_NLOCK);
+inline constexpr auto value_SQLITE_SHM_SHARED = (SQLITE_SHM_SHARED);
+inline constexpr auto value_SQLITE_SHM_UNLOCK = (SQLITE_SHM_UNLOCK);
+inline constexpr auto value_SQLITE_SOURCE_ID = (SQLITE_SOURCE_ID);
+inline constexpr sqlite3_destructor_type value_SQLITE_STATIC = SQLITE_STATIC;
+inline constexpr auto value_SQLITE_STATUS_MALLOC_COUNT = (SQLITE_STATUS_MALLOC_COUNT);
+inline constexpr auto value_SQLITE_STATUS_MALLOC_SIZE = (SQLITE_STATUS_MALLOC_SIZE);
+inline constexpr auto value_SQLITE_STATUS_MEMORY_USED = (SQLITE_STATUS_MEMORY_USED);
+inline constexpr auto value_SQLITE_STATUS_PAGECACHE_OVERFLOW = (SQLITE_STATUS_PAGECACHE_OVERFLOW);
+inline constexpr auto value_SQLITE_STATUS_PAGECACHE_SIZE = (SQLITE_STATUS_PAGECACHE_SIZE);
+inline constexpr auto value_SQLITE_STATUS_PAGECACHE_USED = (SQLITE_STATUS_PAGECACHE_USED);
+inline constexpr auto value_SQLITE_STATUS_PARSER_STACK = (SQLITE_STATUS_PARSER_STACK);
+inline constexpr auto value_SQLITE_STATUS_SCRATCH_OVERFLOW = (SQLITE_STATUS_SCRATCH_OVERFLOW);
+inline constexpr auto value_SQLITE_STATUS_SCRATCH_SIZE = (SQLITE_STATUS_SCRATCH_SIZE);
+inline constexpr auto value_SQLITE_STATUS_SCRATCH_USED = (SQLITE_STATUS_SCRATCH_USED);
+inline constexpr auto value_SQLITE_STMTSTATUS_AUTOINDEX = (SQLITE_STMTSTATUS_AUTOINDEX);
+inline constexpr auto value_SQLITE_STMTSTATUS_FILTER_HIT = (SQLITE_STMTSTATUS_FILTER_HIT);
+inline constexpr auto value_SQLITE_STMTSTATUS_FILTER_MISS = (SQLITE_STMTSTATUS_FILTER_MISS);
+inline constexpr auto value_SQLITE_STMTSTATUS_FULLSCAN_STEP = (SQLITE_STMTSTATUS_FULLSCAN_STEP);
+inline constexpr auto value_SQLITE_STMTSTATUS_MEMUSED = (SQLITE_STMTSTATUS_MEMUSED);
+inline constexpr auto value_SQLITE_STMTSTATUS_REPREPARE = (SQLITE_STMTSTATUS_REPREPARE);
+inline constexpr auto value_SQLITE_STMTSTATUS_RUN = (SQLITE_STMTSTATUS_RUN);
+inline constexpr auto value_SQLITE_STMTSTATUS_SORT = (SQLITE_STMTSTATUS_SORT);
+inline constexpr auto value_SQLITE_STMTSTATUS_VM_STEP = (SQLITE_STMTSTATUS_VM_STEP);
+inline constexpr auto value_SQLITE_SUBTYPE = (SQLITE_SUBTYPE);
+inline constexpr auto value_SQLITE_SYNC_DATAONLY = (SQLITE_SYNC_DATAONLY);
+inline constexpr auto value_SQLITE_SYNC_FULL = (SQLITE_SYNC_FULL);
+inline constexpr auto value_SQLITE_SYNC_NORMAL = (SQLITE_SYNC_NORMAL);
+inline constexpr auto value_SQLITE_TESTCTRL_ALWAYS = (SQLITE_TESTCTRL_ALWAYS);
+inline constexpr auto value_SQLITE_TESTCTRL_ASSERT = (SQLITE_TESTCTRL_ASSERT);
+inline constexpr auto value_SQLITE_TESTCTRL_BENIGN_MALLOC_HOOKS = (SQLITE_TESTCTRL_BENIGN_MALLOC_HOOKS);
+inline constexpr auto value_SQLITE_TESTCTRL_BITVEC_TEST = (SQLITE_TESTCTRL_BITVEC_TEST);
+inline constexpr auto value_SQLITE_TESTCTRL_BYTEORDER = (SQLITE_TESTCTRL_BYTEORDER);
+inline constexpr auto value_SQLITE_TESTCTRL_EXPLAIN_STMT = (SQLITE_TESTCTRL_EXPLAIN_STMT);
+inline constexpr auto value_SQLITE_TESTCTRL_EXTRA_SCHEMA_CHECKS = (SQLITE_TESTCTRL_EXTRA_SCHEMA_CHECKS);
+inline constexpr auto value_SQLITE_TESTCTRL_FAULT_INSTALL = (SQLITE_TESTCTRL_FAULT_INSTALL);
+inline constexpr auto value_SQLITE_TESTCTRL_FIRST = (SQLITE_TESTCTRL_FIRST);
+inline constexpr auto value_SQLITE_TESTCTRL_FK_NO_ACTION = (SQLITE_TESTCTRL_FK_NO_ACTION);
+inline constexpr auto value_SQLITE_TESTCTRL_IMPOSTER = (SQLITE_TESTCTRL_IMPOSTER);
+inline constexpr auto value_SQLITE_TESTCTRL_INTERNAL_FUNCTIONS = (SQLITE_TESTCTRL_INTERNAL_FUNCTIONS);
+inline constexpr auto value_SQLITE_TESTCTRL_ISINIT = (SQLITE_TESTCTRL_ISINIT);
+inline constexpr auto value_SQLITE_TESTCTRL_ISKEYWORD = (SQLITE_TESTCTRL_ISKEYWORD);
+inline constexpr auto value_SQLITE_TESTCTRL_JSON_SELFCHECK = (SQLITE_TESTCTRL_JSON_SELFCHECK);
+inline constexpr auto value_SQLITE_TESTCTRL_LAST = (SQLITE_TESTCTRL_LAST);
+inline constexpr auto value_SQLITE_TESTCTRL_LOCALTIME_FAULT = (SQLITE_TESTCTRL_LOCALTIME_FAULT);
+inline constexpr auto value_SQLITE_TESTCTRL_LOGEST = (SQLITE_TESTCTRL_LOGEST);
+inline constexpr auto value_SQLITE_TESTCTRL_NEVER_CORRUPT = (SQLITE_TESTCTRL_NEVER_CORRUPT);
+inline constexpr auto value_SQLITE_TESTCTRL_ONCE_RESET_THRESHOLD = (SQLITE_TESTCTRL_ONCE_RESET_THRESHOLD);
+inline constexpr auto value_SQLITE_TESTCTRL_OPTIMIZATIONS = (SQLITE_TESTCTRL_OPTIMIZATIONS);
+inline constexpr auto value_SQLITE_TESTCTRL_PARSER_COVERAGE = (SQLITE_TESTCTRL_PARSER_COVERAGE);
+inline constexpr auto value_SQLITE_TESTCTRL_PENDING_BYTE = (SQLITE_TESTCTRL_PENDING_BYTE);
+inline constexpr auto value_SQLITE_TESTCTRL_PRNG_RESET = (SQLITE_TESTCTRL_PRNG_RESET);
+inline constexpr auto value_SQLITE_TESTCTRL_PRNG_RESTORE = (SQLITE_TESTCTRL_PRNG_RESTORE);
+inline constexpr auto value_SQLITE_TESTCTRL_PRNG_SAVE = (SQLITE_TESTCTRL_PRNG_SAVE);
+inline constexpr auto value_SQLITE_TESTCTRL_PRNG_SEED = (SQLITE_TESTCTRL_PRNG_SEED);
+inline constexpr auto value_SQLITE_TESTCTRL_RESERVE = (SQLITE_TESTCTRL_RESERVE);
+inline constexpr auto value_SQLITE_TESTCTRL_RESULT_INTREAL = (SQLITE_TESTCTRL_RESULT_INTREAL);
+inline constexpr auto value_SQLITE_TESTCTRL_SCRATCHMALLOC = (SQLITE_TESTCTRL_SCRATCHMALLOC);
+inline constexpr auto value_SQLITE_TESTCTRL_SEEK_COUNT = (SQLITE_TESTCTRL_SEEK_COUNT);
+inline constexpr auto value_SQLITE_TESTCTRL_SORTER_MMAP = (SQLITE_TESTCTRL_SORTER_MMAP);
+inline constexpr auto value_SQLITE_TESTCTRL_TRACEFLAGS = (SQLITE_TESTCTRL_TRACEFLAGS);
+inline constexpr auto value_SQLITE_TESTCTRL_TUNE = (SQLITE_TESTCTRL_TUNE);
+inline constexpr auto value_SQLITE_TESTCTRL_USELONGDOUBLE = (SQLITE_TESTCTRL_USELONGDOUBLE);
+inline constexpr auto value_SQLITE_TESTCTRL_VDBE_COVERAGE = (SQLITE_TESTCTRL_VDBE_COVERAGE);
+inline constexpr auto value_SQLITE_TEXT = (SQLITE_TEXT);
+inline constexpr auto value_SQLITE_TOOBIG = (SQLITE_TOOBIG);
+inline constexpr auto value_SQLITE_TRACE_CLOSE = (SQLITE_TRACE_CLOSE);
+inline constexpr auto value_SQLITE_TRACE_PROFILE = (SQLITE_TRACE_PROFILE);
+inline constexpr auto value_SQLITE_TRACE_ROW = (SQLITE_TRACE_ROW);
+inline constexpr auto value_SQLITE_TRACE_STMT = (SQLITE_TRACE_STMT);
+inline constexpr auto value_SQLITE_TRANSACTION = (SQLITE_TRANSACTION);
+inline const sqlite3_destructor_type value_SQLITE_TRANSIENT = SQLITE_TRANSIENT;
+inline constexpr auto value_SQLITE_TXN_NONE = (SQLITE_TXN_NONE);
+inline constexpr auto value_SQLITE_TXN_READ = (SQLITE_TXN_READ);
+inline constexpr auto value_SQLITE_TXN_WRITE = (SQLITE_TXN_WRITE);
+inline constexpr auto value_SQLITE_UPDATE = (SQLITE_UPDATE);
+inline constexpr auto value_SQLITE_UTF16 = (SQLITE_UTF16);
+inline constexpr auto value_SQLITE_UTF16BE = (SQLITE_UTF16BE);
+inline constexpr auto value_SQLITE_UTF16LE = (SQLITE_UTF16LE);
+inline constexpr auto value_SQLITE_UTF16_ALIGNED = (SQLITE_UTF16_ALIGNED);
+inline constexpr auto value_SQLITE_UTF8 = (SQLITE_UTF8);
+inline constexpr auto value_SQLITE_VERSION = (SQLITE_VERSION);
+inline constexpr auto value_SQLITE_VERSION_NUMBER = (SQLITE_VERSION_NUMBER);
+inline constexpr auto value_SQLITE_VTAB_CONSTRAINT_SUPPORT = (SQLITE_VTAB_CONSTRAINT_SUPPORT);
+inline constexpr auto value_SQLITE_VTAB_DIRECTONLY = (SQLITE_VTAB_DIRECTONLY);
+inline constexpr auto value_SQLITE_VTAB_INNOCUOUS = (SQLITE_VTAB_INNOCUOUS);
+inline constexpr auto value_SQLITE_VTAB_USES_ALL_SCHEMAS = (SQLITE_VTAB_USES_ALL_SCHEMAS);
+inline constexpr auto value_SQLITE_WARNING = (SQLITE_WARNING);
+inline constexpr auto value_SQLITE_WARNING_AUTOINDEX = (SQLITE_WARNING_AUTOINDEX);
+inline constexpr auto value_SQLITE_WIN32_DATA_DIRECTORY_TYPE = (SQLITE_WIN32_DATA_DIRECTORY_TYPE);
+inline constexpr auto value_SQLITE_WIN32_TEMP_DIRECTORY_TYPE = (SQLITE_WIN32_TEMP_DIRECTORY_TYPE);
+}  // namespace mwrap_sqlite3_capture
+
+#undef FTS5_TOKENIZE_AUX
+#undef FTS5_TOKENIZE_DOCUMENT
+#undef FTS5_TOKENIZE_PREFIX
+#undef FTS5_TOKENIZE_QUERY
+#undef FTS5_TOKEN_COLOCATED
+#undef SQLITE3_TEXT
+#undef SQLITE_ABORT
+#undef SQLITE_ABORT_ROLLBACK
+#undef SQLITE_ACCESS_EXISTS
+#undef SQLITE_ACCESS_READ
+#undef SQLITE_ACCESS_READWRITE
+#undef SQLITE_ALTER_TABLE
+#undef SQLITE_ANALYZE
+#undef SQLITE_ANY
+#undef SQLITE_ATTACH
+#undef SQLITE_AUTH
+#undef SQLITE_AUTH_USER
+#undef SQLITE_BLOB
+#undef SQLITE_BUSY
+#undef SQLITE_BUSY_RECOVERY
+#undef SQLITE_BUSY_SNAPSHOT
+#undef SQLITE_BUSY_TIMEOUT
+#undef SQLITE_CANTOPEN
+#undef SQLITE_CANTOPEN_CONVPATH
+#undef SQLITE_CANTOPEN_DIRTYWAL
+#undef SQLITE_CANTOPEN_FULLPATH
+#undef SQLITE_CANTOPEN_ISDIR
+#undef SQLITE_CANTOPEN_NOTEMPDIR
+#undef SQLITE_CANTOPEN_SYMLINK
+#undef SQLITE_CHECKPOINT_FULL
+#undef SQLITE_CHECKPOINT_PASSIVE
+#undef SQLITE_CHECKPOINT_RESTART
+#undef SQLITE_CHECKPOINT_TRUNCATE
+#undef SQLITE_CONFIG_COVERING_INDEX_SCAN
+#undef SQLITE_CONFIG_GETMALLOC
+#undef SQLITE_CONFIG_GETMUTEX
+#undef SQLITE_CONFIG_GETPCACHE
+#undef SQLITE_CONFIG_GETPCACHE2
+#undef SQLITE_CONFIG_HEAP
+#undef SQLITE_CONFIG_LOG
+#undef SQLITE_CONFIG_LOOKASIDE
+#undef SQLITE_CONFIG_MALLOC
+#undef SQLITE_CONFIG_MEMDB_MAXSIZE
+#undef SQLITE_CONFIG_MEMSTATUS
+#undef SQLITE_CONFIG_MMAP_SIZE
+#undef SQLITE_CONFIG_MULTITHREAD
+#undef SQLITE_CONFIG_MUTEX
+#undef SQLITE_CONFIG_PAGECACHE
+#undef SQLITE_CONFIG_PCACHE
+#undef SQLITE_CONFIG_PCACHE2
+#undef SQLITE_CONFIG_PCACHE_HDRSZ
+#undef SQLITE_CONFIG_PMASZ
+#undef SQLITE_CONFIG_ROWID_IN_VIEW
+#undef SQLITE_CONFIG_SCRATCH
+#undef SQLITE_CONFIG_SERIALIZED
+#undef SQLITE_CONFIG_SINGLETHREAD
+#undef SQLITE_CONFIG_SMALL_MALLOC
+#undef SQLITE_CONFIG_SORTERREF_SIZE
+#undef SQLITE_CONFIG_SQLLOG
+#undef SQLITE_CONFIG_STMTJRNL_SPILL
+#undef SQLITE_CONFIG_URI
+#undef SQLITE_CONFIG_WIN32_HEAPSIZE
+#undef SQLITE_CONSTRAINT
+#undef SQLITE_CONSTRAINT_CHECK
+#undef SQLITE_CONSTRAINT_COMMITHOOK
+#undef SQLITE_CONSTRAINT_DATATYPE
+#undef SQLITE_CONSTRAINT_FOREIGNKEY
+#undef SQLITE_CONSTRAINT_FUNCTION
+#undef SQLITE_CONSTRAINT_NOTNULL
+#undef SQLITE_CONSTRAINT_PINNED
+#undef SQLITE_CONSTRAINT_PRIMARYKEY
+#undef SQLITE_CONSTRAINT_ROWID
+#undef SQLITE_CONSTRAINT_TRIGGER
+#undef SQLITE_CONSTRAINT_UNIQUE
+#undef SQLITE_CONSTRAINT_VTAB
+#undef SQLITE_COPY
+#undef SQLITE_CORRUPT
+#undef SQLITE_CORRUPT_INDEX
+#undef SQLITE_CORRUPT_SEQUENCE
+#undef SQLITE_CORRUPT_VTAB
+#undef SQLITE_CREATE_INDEX
+#undef SQLITE_CREATE_TABLE
+#undef SQLITE_CREATE_TEMP_INDEX
+#undef SQLITE_CREATE_TEMP_TABLE
+#undef SQLITE_CREATE_TEMP_TRIGGER
+#undef SQLITE_CREATE_TEMP_VIEW
+#undef SQLITE_CREATE_TRIGGER
+#undef SQLITE_CREATE_VIEW
+#undef SQLITE_CREATE_VTABLE
+#undef SQLITE_DBCONFIG_DEFENSIVE
+#undef SQLITE_DBCONFIG_DQS_DDL
+#undef SQLITE_DBCONFIG_DQS_DML
+#undef SQLITE_DBCONFIG_ENABLE_FKEY
+#undef SQLITE_DBCONFIG_ENABLE_FTS3_TOKENIZER
+#undef SQLITE_DBCONFIG_ENABLE_LOAD_EXTENSION
+#undef SQLITE_DBCONFIG_ENABLE_QPSG
+#undef SQLITE_DBCONFIG_ENABLE_TRIGGER
+#undef SQLITE_DBCONFIG_ENABLE_VIEW
+#undef SQLITE_DBCONFIG_LEGACY_ALTER_TABLE
+#undef SQLITE_DBCONFIG_LEGACY_FILE_FORMAT
+#undef SQLITE_DBCONFIG_LOOKASIDE
+#undef SQLITE_DBCONFIG_MAINDBNAME
+#undef SQLITE_DBCONFIG_MAX
+#undef SQLITE_DBCONFIG_NO_CKPT_ON_CLOSE
+#undef SQLITE_DBCONFIG_RESET_DATABASE
+#undef SQLITE_DBCONFIG_REVERSE_SCANORDER
+#undef SQLITE_DBCONFIG_STMT_SCANSTATUS
+#undef SQLITE_DBCONFIG_TRIGGER_EQP
+#undef SQLITE_DBCONFIG_TRUSTED_SCHEMA
+#undef SQLITE_DBCONFIG_WRITABLE_SCHEMA
+#undef SQLITE_DBSTATUS_CACHE_HIT
+#undef SQLITE_DBSTATUS_CACHE_MISS
+#undef SQLITE_DBSTATUS_CACHE_SPILL
+#undef SQLITE_DBSTATUS_CACHE_USED
+#undef SQLITE_DBSTATUS_CACHE_USED_SHARED
+#undef SQLITE_DBSTATUS_CACHE_WRITE
+#undef SQLITE_DBSTATUS_DEFERRED_FKS
+#undef SQLITE_DBSTATUS_LOOKASIDE_HIT
+#undef SQLITE_DBSTATUS_LOOKASIDE_MISS_FULL
+#undef SQLITE_DBSTATUS_LOOKASIDE_MISS_SIZE
+#undef SQLITE_DBSTATUS_LOOKASIDE_USED
+#undef SQLITE_DBSTATUS_MAX
+#undef SQLITE_DBSTATUS_SCHEMA_USED
+#undef SQLITE_DBSTATUS_STMT_USED
+#undef SQLITE_DELETE
+#undef SQLITE_DENY
+#undef SQLITE_DESERIALIZE_FREEONCLOSE
+#undef SQLITE_DESERIALIZE_READONLY
+#undef SQLITE_DESERIALIZE_RESIZEABLE
+#undef SQLITE_DETACH
+#undef SQLITE_DETERMINISTIC
+#undef SQLITE_DIRECTONLY
+#undef SQLITE_DONE
+#undef SQLITE_DROP_INDEX
+#undef SQLITE_DROP_TABLE
+#undef SQLITE_DROP_TEMP_INDEX
+#undef SQLITE_DROP_TEMP_TABLE
+#undef SQLITE_DROP_TEMP_TRIGGER
+#undef SQLITE_DROP_TEMP_VIEW
+#undef SQLITE_DROP_TRIGGER
+#undef SQLITE_DROP_VIEW
+#undef SQLITE_DROP_VTABLE
+#undef SQLITE_EMPTY
+#undef SQLITE_ERROR
+#undef SQLITE_ERROR_MISSING_COLLSEQ
+#undef SQLITE_ERROR_RETRY
+#undef SQLITE_ERROR_SNAPSHOT
+#undef SQLITE_FAIL
+#undef SQLITE_FCNTL_BEGIN_ATOMIC_WRITE
+#undef SQLITE_FCNTL_BUSYHANDLER
+#undef SQLITE_FCNTL_CHUNK_SIZE
+#undef SQLITE_FCNTL_CKPT_DONE
+#undef SQLITE_FCNTL_CKPT_START
+#undef SQLITE_FCNTL_CKSM_FILE
+#undef SQLITE_FCNTL_COMMIT_ATOMIC_WRITE
+#undef SQLITE_FCNTL_COMMIT_PHASETWO
+#undef SQLITE_FCNTL_DATA_VERSION
+#undef SQLITE_FCNTL_EXTERNAL_READER
+#undef SQLITE_FCNTL_FILE_POINTER
+#undef SQLITE_FCNTL_GET_LOCKPROXYFILE
+#undef SQLITE_FCNTL_HAS_MOVED
+#undef SQLITE_FCNTL_JOURNAL_POINTER
+#undef SQLITE_FCNTL_LAST_ERRNO
+#undef SQLITE_FCNTL_LOCKSTATE
+#undef SQLITE_FCNTL_LOCK_TIMEOUT
+#undef SQLITE_FCNTL_MMAP_SIZE
+#undef SQLITE_FCNTL_OVERWRITE
+#undef SQLITE_FCNTL_PDB
+#undef SQLITE_FCNTL_PERSIST_WAL
+#undef SQLITE_FCNTL_POWERSAFE_OVERWRITE
+#undef SQLITE_FCNTL_PRAGMA
+#undef SQLITE_FCNTL_RBU
+#undef SQLITE_FCNTL_RESERVE_BYTES
+#undef SQLITE_FCNTL_RESET_CACHE
+#undef SQLITE_FCNTL_ROLLBACK_ATOMIC_WRITE
+#undef SQLITE_FCNTL_SET_LOCKPROXYFILE
+#undef SQLITE_FCNTL_SIZE_HINT
+#undef SQLITE_FCNTL_SIZE_LIMIT
+#undef SQLITE_FCNTL_SYNC
+#undef SQLITE_FCNTL_SYNC_OMITTED
+#undef SQLITE_FCNTL_TEMPFILENAME
+#undef SQLITE_FCNTL_TRACE
+#undef SQLITE_FCNTL_VFSNAME
+#undef SQLITE_FCNTL_VFS_POINTER
+#undef SQLITE_FCNTL_WAL_BLOCK
+#undef SQLITE_FCNTL_WIN32_AV_RETRY
+#undef SQLITE_FCNTL_WIN32_GET_HANDLE
+#undef SQLITE_FCNTL_WIN32_SET_HANDLE
+#undef SQLITE_FCNTL_ZIPVFS
+#undef SQLITE_FLOAT
+#undef SQLITE_FORMAT
+#undef SQLITE_FULL
+#undef SQLITE_FUNCTION
+#undef SQLITE_GET_LOCKPROXYFILE
+#undef SQLITE_IGNORE
+#undef SQLITE_INDEX_CONSTRAINT_EQ
+#undef SQLITE_INDEX_CONSTRAINT_FUNCTION
+#undef SQLITE_INDEX_CONSTRAINT_GE
+#undef SQLITE_INDEX_CONSTRAINT_GLOB
+#undef SQLITE_INDEX_CONSTRAINT_GT
+#undef SQLITE_INDEX_CONSTRAINT_IS
+#undef SQLITE_INDEX_CONSTRAINT_ISNOT
+#undef SQLITE_INDEX_CONSTRAINT_ISNOTNULL
+#undef SQLITE_INDEX_CONSTRAINT_ISNULL
+#undef SQLITE_INDEX_CONSTRAINT_LE
+#undef SQLITE_INDEX_CONSTRAINT_LIKE
+#undef SQLITE_INDEX_CONSTRAINT_LIMIT
+#undef SQLITE_INDEX_CONSTRAINT_LT
+#undef SQLITE_INDEX_CONSTRAINT_MATCH
+#undef SQLITE_INDEX_CONSTRAINT_NE
+#undef SQLITE_INDEX_CONSTRAINT_OFFSET
+#undef SQLITE_INDEX_CONSTRAINT_REGEXP
+#undef SQLITE_INDEX_SCAN_UNIQUE
+#undef SQLITE_INNOCUOUS
+#undef SQLITE_INSERT
+#undef SQLITE_INTEGER
+#undef SQLITE_INTERNAL
+#undef SQLITE_INTERRUPT
+#undef SQLITE_IOCAP_ATOMIC
+#undef SQLITE_IOCAP_ATOMIC16K
+#undef SQLITE_IOCAP_ATOMIC1K
+#undef SQLITE_IOCAP_ATOMIC2K
+#undef SQLITE_IOCAP_ATOMIC32K
+#undef SQLITE_IOCAP_ATOMIC4K
+#undef SQLITE_IOCAP_ATOMIC512
+#undef SQLITE_IOCAP_ATOMIC64K
+#undef SQLITE_IOCAP_ATOMIC8K
+#undef SQLITE_IOCAP_BATCH_ATOMIC
+#undef SQLITE_IOCAP_IMMUTABLE
+#undef SQLITE_IOCAP_POWERSAFE_OVERWRITE
+#undef SQLITE_IOCAP_SAFE_APPEND
+#undef SQLITE_IOCAP_SEQUENTIAL
+#undef SQLITE_IOCAP_UNDELETABLE_WHEN_OPEN
+#undef SQLITE_IOERR
+#undef SQLITE_IOERR_ACCESS
+#undef SQLITE_IOERR_AUTH
+#undef SQLITE_IOERR_BEGIN_ATOMIC
+#undef SQLITE_IOERR_BLOCKED
+#undef SQLITE_IOERR_CHECKRESERVEDLOCK
+#undef SQLITE_IOERR_CLOSE
+#undef SQLITE_IOERR_COMMIT_ATOMIC
+#undef SQLITE_IOERR_CONVPATH
+#undef SQLITE_IOERR_CORRUPTFS
+#undef SQLITE_IOERR_DATA
+#undef SQLITE_IOERR_DELETE
+#undef SQLITE_IOERR_DELETE_NOENT
+#undef SQLITE_IOERR_DIR_CLOSE
+#undef SQLITE_IOERR_DIR_FSYNC
+#undef SQLITE_IOERR_FSTAT
+#undef SQLITE_IOERR_FSYNC
+#undef SQLITE_IOERR_GETTEMPPATH
+#undef SQLITE_IOERR_IN_PAGE
+#undef SQLITE_IOERR_LOCK
+#undef SQLITE_IOERR_MMAP
+#undef SQLITE_IOERR_NOMEM
+#undef SQLITE_IOERR_RDLOCK
+#undef SQLITE_IOERR_READ
+#undef SQLITE_IOERR_ROLLBACK_ATOMIC
+#undef SQLITE_IOERR_SEEK
+#undef SQLITE_IOERR_SHMLOCK
+#undef SQLITE_IOERR_SHMMAP
+#undef SQLITE_IOERR_SHMOPEN
+#undef SQLITE_IOERR_SHMSIZE
+#undef SQLITE_IOERR_SHORT_READ
+#undef SQLITE_IOERR_TRUNCATE
+#undef SQLITE_IOERR_UNLOCK
+#undef SQLITE_IOERR_VNODE
+#undef SQLITE_IOERR_WRITE
+#undef SQLITE_LAST_ERRNO
+#undef SQLITE_LIMIT_ATTACHED
+#undef SQLITE_LIMIT_COLUMN
+#undef SQLITE_LIMIT_COMPOUND_SELECT
+#undef SQLITE_LIMIT_EXPR_DEPTH
+#undef SQLITE_LIMIT_FUNCTION_ARG
+#undef SQLITE_LIMIT_LENGTH
+#undef SQLITE_LIMIT_LIKE_PATTERN_LENGTH
+#undef SQLITE_LIMIT_SQL_LENGTH
+#undef SQLITE_LIMIT_TRIGGER_DEPTH
+#undef SQLITE_LIMIT_VARIABLE_NUMBER
+#undef SQLITE_LIMIT_VDBE_OP
+#undef SQLITE_LIMIT_WORKER_THREADS
+#undef SQLITE_LOCKED
+#undef SQLITE_LOCKED_SHAREDCACHE
+#undef SQLITE_LOCKED_VTAB
+#undef SQLITE_LOCK_EXCLUSIVE
+#undef SQLITE_LOCK_NONE
+#undef SQLITE_LOCK_PENDING
+#undef SQLITE_LOCK_RESERVED
+#undef SQLITE_LOCK_SHARED
+#undef SQLITE_MISMATCH
+#undef SQLITE_MISUSE
+#undef SQLITE_MUTEX_FAST
+#undef SQLITE_MUTEX_RECURSIVE
+#undef SQLITE_MUTEX_STATIC_APP1
+#undef SQLITE_MUTEX_STATIC_APP2
+#undef SQLITE_MUTEX_STATIC_APP3
+#undef SQLITE_MUTEX_STATIC_LRU
+#undef SQLITE_MUTEX_STATIC_LRU2
+#undef SQLITE_MUTEX_STATIC_MAIN
+#undef SQLITE_MUTEX_STATIC_MASTER
+#undef SQLITE_MUTEX_STATIC_MEM
+#undef SQLITE_MUTEX_STATIC_MEM2
+#undef SQLITE_MUTEX_STATIC_OPEN
+#undef SQLITE_MUTEX_STATIC_PMEM
+#undef SQLITE_MUTEX_STATIC_PRNG
+#undef SQLITE_MUTEX_STATIC_VFS1
+#undef SQLITE_MUTEX_STATIC_VFS2
+#undef SQLITE_MUTEX_STATIC_VFS3
+#undef SQLITE_NOLFS
+#undef SQLITE_NOMEM
+#undef SQLITE_NOTADB
+#undef SQLITE_NOTFOUND
+#undef SQLITE_NOTICE
+#undef SQLITE_NOTICE_RBU
+#undef SQLITE_NOTICE_RECOVER_ROLLBACK
+#undef SQLITE_NOTICE_RECOVER_WAL
+#undef SQLITE_NULL
+#undef SQLITE_OK
+#undef SQLITE_OK_LOAD_PERMANENTLY
+#undef SQLITE_OK_SYMLINK
+#undef SQLITE_OPEN_AUTOPROXY
+#undef SQLITE_OPEN_CREATE
+#undef SQLITE_OPEN_DELETEONCLOSE
+#undef SQLITE_OPEN_EXCLUSIVE
+#undef SQLITE_OPEN_EXRESCODE
+#undef SQLITE_OPEN_FULLMUTEX
+#undef SQLITE_OPEN_MAIN_DB
+#undef SQLITE_OPEN_MAIN_JOURNAL
+#undef SQLITE_OPEN_MASTER_JOURNAL
+#undef SQLITE_OPEN_MEMORY
+#undef SQLITE_OPEN_NOFOLLOW
+#undef SQLITE_OPEN_NOMUTEX
+#undef SQLITE_OPEN_PRIVATECACHE
+#undef SQLITE_OPEN_READONLY
+#undef SQLITE_OPEN_READWRITE
+#undef SQLITE_OPEN_SHAREDCACHE
+#undef SQLITE_OPEN_SUBJOURNAL
+#undef SQLITE_OPEN_SUPER_JOURNAL
+#undef SQLITE_OPEN_TEMP_DB
+#undef SQLITE_OPEN_TEMP_JOURNAL
+#undef SQLITE_OPEN_TRANSIENT_DB
+#undef SQLITE_OPEN_URI
+#undef SQLITE_OPEN_WAL
+#undef SQLITE_PERM
+#undef SQLITE_PRAGMA
+#undef SQLITE_PREPARE_NORMALIZE
+#undef SQLITE_PREPARE_NO_VTAB
+#undef SQLITE_PREPARE_PERSISTENT
+#undef SQLITE_PROTOCOL
+#undef SQLITE_RANGE
+#undef SQLITE_READ
+#undef SQLITE_READONLY
+#undef SQLITE_READONLY_CANTINIT
+#undef SQLITE_READONLY_CANTLOCK
+#undef SQLITE_READONLY_DBMOVED
+#undef SQLITE_READONLY_DIRECTORY
+#undef SQLITE_READONLY_RECOVERY
+#undef SQLITE_READONLY_ROLLBACK
+#undef SQLITE_RECURSIVE
+#undef SQLITE_REINDEX
+#undef SQLITE_REPLACE
+#undef SQLITE_RESULT_SUBTYPE
+#undef SQLITE_ROLLBACK
+#undef SQLITE_ROW
+#undef SQLITE_SAVEPOINT
+#undef SQLITE_SCANSTAT_COMPLEX
+#undef SQLITE_SCANSTAT_EST
+#undef SQLITE_SCANSTAT_EXPLAIN
+#undef SQLITE_SCANSTAT_NAME
+#undef SQLITE_SCANSTAT_NCYCLE
+#undef SQLITE_SCANSTAT_NLOOP
+#undef SQLITE_SCANSTAT_NVISIT
+#undef SQLITE_SCANSTAT_PARENTID
+#undef SQLITE_SCANSTAT_SELECTID
+#undef SQLITE_SCHEMA
+#undef SQLITE_SELECT
+#undef SQLITE_SERIALIZE_NOCOPY
+#undef SQLITE_SET_LOCKPROXYFILE
+#undef SQLITE_SHM_EXCLUSIVE
+#undef SQLITE_SHM_LOCK
+#undef SQLITE_SHM_NLOCK
+#undef SQLITE_SHM_SHARED
+#undef SQLITE_SHM_UNLOCK
+#undef SQLITE_SOURCE_ID
+#undef SQLITE_STATIC
+#undef SQLITE_STATUS_MALLOC_COUNT
+#undef SQLITE_STATUS_MALLOC_SIZE
+#undef SQLITE_STATUS_MEMORY_USED
+#undef SQLITE_STATUS_PAGECACHE_OVERFLOW
+#undef SQLITE_STATUS_PAGECACHE_SIZE
+#undef SQLITE_STATUS_PAGECACHE_USED
+#undef SQLITE_STATUS_PARSER_STACK
+#undef SQLITE_STATUS_SCRATCH_OVERFLOW
+#undef SQLITE_STATUS_SCRATCH_SIZE
+#undef SQLITE_STATUS_SCRATCH_USED
+#undef SQLITE_STMTSTATUS_AUTOINDEX
+#undef SQLITE_STMTSTATUS_FILTER_HIT
+#undef SQLITE_STMTSTATUS_FILTER_MISS
+#undef SQLITE_STMTSTATUS_FULLSCAN_STEP
+#undef SQLITE_STMTSTATUS_MEMUSED
+#undef SQLITE_STMTSTATUS_REPREPARE
+#undef SQLITE_STMTSTATUS_RUN
+#undef SQLITE_STMTSTATUS_SORT
+#undef SQLITE_STMTSTATUS_VM_STEP
+#undef SQLITE_SUBTYPE
+#undef SQLITE_SYNC_DATAONLY
+#undef SQLITE_SYNC_FULL
+#undef SQLITE_SYNC_NORMAL
+#undef SQLITE_TESTCTRL_ALWAYS
+#undef SQLITE_TESTCTRL_ASSERT
+#undef SQLITE_TESTCTRL_BENIGN_MALLOC_HOOKS
+#undef SQLITE_TESTCTRL_BITVEC_TEST
+#undef SQLITE_TESTCTRL_BYTEORDER
+#undef SQLITE_TESTCTRL_EXPLAIN_STMT
+#undef SQLITE_TESTCTRL_EXTRA_SCHEMA_CHECKS
+#undef SQLITE_TESTCTRL_FAULT_INSTALL
+#undef SQLITE_TESTCTRL_FIRST
+#undef SQLITE_TESTCTRL_FK_NO_ACTION
+#undef SQLITE_TESTCTRL_IMPOSTER
+#undef SQLITE_TESTCTRL_INTERNAL_FUNCTIONS
+#undef SQLITE_TESTCTRL_ISINIT
+#undef SQLITE_TESTCTRL_ISKEYWORD
+#undef SQLITE_TESTCTRL_JSON_SELFCHECK
+#undef SQLITE_TESTCTRL_LAST
+#undef SQLITE_TESTCTRL_LOCALTIME_FAULT
+#undef SQLITE_TESTCTRL_LOGEST
+#undef SQLITE_TESTCTRL_NEVER_CORRUPT
+#undef SQLITE_TESTCTRL_ONCE_RESET_THRESHOLD
+#undef SQLITE_TESTCTRL_OPTIMIZATIONS
+#undef SQLITE_TESTCTRL_PARSER_COVERAGE
+#undef SQLITE_TESTCTRL_PENDING_BYTE
+#undef SQLITE_TESTCTRL_PRNG_RESET
+#undef SQLITE_TESTCTRL_PRNG_RESTORE
+#undef SQLITE_TESTCTRL_PRNG_SAVE
+#undef SQLITE_TESTCTRL_PRNG_SEED
+#undef SQLITE_TESTCTRL_RESERVE
+#undef SQLITE_TESTCTRL_RESULT_INTREAL
+#undef SQLITE_TESTCTRL_SCRATCHMALLOC
+#undef SQLITE_TESTCTRL_SEEK_COUNT
+#undef SQLITE_TESTCTRL_SORTER_MMAP
+#undef SQLITE_TESTCTRL_TRACEFLAGS
+#undef SQLITE_TESTCTRL_TUNE
+#undef SQLITE_TESTCTRL_USELONGDOUBLE
+#undef SQLITE_TESTCTRL_VDBE_COVERAGE
+#undef SQLITE_TEXT
+#undef SQLITE_TOOBIG
+#undef SQLITE_TRACE_CLOSE
+#undef SQLITE_TRACE_PROFILE
+#undef SQLITE_TRACE_ROW
+#undef SQLITE_TRACE_STMT
+#undef SQLITE_TRANSACTION
+#undef SQLITE_TRANSIENT
+#undef SQLITE_TXN_NONE
+#undef SQLITE_TXN_READ
+#undef SQLITE_TXN_WRITE
+#undef SQLITE_UPDATE
+#undef SQLITE_UTF16
+#undef SQLITE_UTF16BE
+#undef SQLITE_UTF16LE
+#undef SQLITE_UTF16_ALIGNED
+#undef SQLITE_UTF8
+#undef SQLITE_VERSION
+#undef SQLITE_VERSION_NUMBER
+#undef SQLITE_VTAB_CONSTRAINT_SUPPORT
+#undef SQLITE_VTAB_DIRECTONLY
+#undef SQLITE_VTAB_INNOCUOUS
+#undef SQLITE_VTAB_USES_ALL_SCHEMAS
+#undef SQLITE_WARNING
+#undef SQLITE_WARNING_AUTOINDEX
+#undef SQLITE_WIN32_DATA_DIRECTORY_TYPE
+#undef SQLITE_WIN32_TEMP_DIRECTORY_TYPE
+
+export module sunrisepeak.mwrap.sqlite3.macros;
+
+export namespace sunrisepeak::mwrap::sqlite3::macros {
+inline constexpr auto FTS5_TOKENIZE_AUX = mwrap_sqlite3_capture::value_FTS5_TOKENIZE_AUX;
+inline constexpr auto FTS5_TOKENIZE_DOCUMENT = mwrap_sqlite3_capture::value_FTS5_TOKENIZE_DOCUMENT;
+inline constexpr auto FTS5_TOKENIZE_PREFIX = mwrap_sqlite3_capture::value_FTS5_TOKENIZE_PREFIX;
+inline constexpr auto FTS5_TOKENIZE_QUERY = mwrap_sqlite3_capture::value_FTS5_TOKENIZE_QUERY;
+inline constexpr auto FTS5_TOKEN_COLOCATED = mwrap_sqlite3_capture::value_FTS5_TOKEN_COLOCATED;
+inline constexpr auto SQLITE3_TEXT = mwrap_sqlite3_capture::value_SQLITE3_TEXT;
+inline constexpr auto SQLITE_ABORT = mwrap_sqlite3_capture::value_SQLITE_ABORT;
+inline constexpr auto SQLITE_ABORT_ROLLBACK = mwrap_sqlite3_capture::value_SQLITE_ABORT_ROLLBACK;
+inline constexpr auto SQLITE_ACCESS_EXISTS = mwrap_sqlite3_capture::value_SQLITE_ACCESS_EXISTS;
+inline constexpr auto SQLITE_ACCESS_READ = mwrap_sqlite3_capture::value_SQLITE_ACCESS_READ;
+inline constexpr auto SQLITE_ACCESS_READWRITE = mwrap_sqlite3_capture::value_SQLITE_ACCESS_READWRITE;
+inline constexpr auto SQLITE_ALTER_TABLE = mwrap_sqlite3_capture::value_SQLITE_ALTER_TABLE;
+inline constexpr auto SQLITE_ANALYZE = mwrap_sqlite3_capture::value_SQLITE_ANALYZE;
+inline constexpr auto SQLITE_ANY = mwrap_sqlite3_capture::value_SQLITE_ANY;
+inline constexpr auto SQLITE_ATTACH = mwrap_sqlite3_capture::value_SQLITE_ATTACH;
+inline constexpr auto SQLITE_AUTH = mwrap_sqlite3_capture::value_SQLITE_AUTH;
+inline constexpr auto SQLITE_AUTH_USER = mwrap_sqlite3_capture::value_SQLITE_AUTH_USER;
+inline constexpr auto SQLITE_BLOB = mwrap_sqlite3_capture::value_SQLITE_BLOB;
+inline constexpr auto SQLITE_BUSY = mwrap_sqlite3_capture::value_SQLITE_BUSY;
+inline constexpr auto SQLITE_BUSY_RECOVERY = mwrap_sqlite3_capture::value_SQLITE_BUSY_RECOVERY;
+inline constexpr auto SQLITE_BUSY_SNAPSHOT = mwrap_sqlite3_capture::value_SQLITE_BUSY_SNAPSHOT;
+inline constexpr auto SQLITE_BUSY_TIMEOUT = mwrap_sqlite3_capture::value_SQLITE_BUSY_TIMEOUT;
+inline constexpr auto SQLITE_CANTOPEN = mwrap_sqlite3_capture::value_SQLITE_CANTOPEN;
+inline constexpr auto SQLITE_CANTOPEN_CONVPATH = mwrap_sqlite3_capture::value_SQLITE_CANTOPEN_CONVPATH;
+inline constexpr auto SQLITE_CANTOPEN_DIRTYWAL = mwrap_sqlite3_capture::value_SQLITE_CANTOPEN_DIRTYWAL;
+inline constexpr auto SQLITE_CANTOPEN_FULLPATH = mwrap_sqlite3_capture::value_SQLITE_CANTOPEN_FULLPATH;
+inline constexpr auto SQLITE_CANTOPEN_ISDIR = mwrap_sqlite3_capture::value_SQLITE_CANTOPEN_ISDIR;
+inline constexpr auto SQLITE_CANTOPEN_NOTEMPDIR = mwrap_sqlite3_capture::value_SQLITE_CANTOPEN_NOTEMPDIR;
+inline constexpr auto SQLITE_CANTOPEN_SYMLINK = mwrap_sqlite3_capture::value_SQLITE_CANTOPEN_SYMLINK;
+inline constexpr auto SQLITE_CHECKPOINT_FULL = mwrap_sqlite3_capture::value_SQLITE_CHECKPOINT_FULL;
+inline constexpr auto SQLITE_CHECKPOINT_PASSIVE = mwrap_sqlite3_capture::value_SQLITE_CHECKPOINT_PASSIVE;
+inline constexpr auto SQLITE_CHECKPOINT_RESTART = mwrap_sqlite3_capture::value_SQLITE_CHECKPOINT_RESTART;
+inline constexpr auto SQLITE_CHECKPOINT_TRUNCATE = mwrap_sqlite3_capture::value_SQLITE_CHECKPOINT_TRUNCATE;
+inline constexpr auto SQLITE_CONFIG_COVERING_INDEX_SCAN = mwrap_sqlite3_capture::value_SQLITE_CONFIG_COVERING_INDEX_SCAN;
+inline constexpr auto SQLITE_CONFIG_GETMALLOC = mwrap_sqlite3_capture::value_SQLITE_CONFIG_GETMALLOC;
+inline constexpr auto SQLITE_CONFIG_GETMUTEX = mwrap_sqlite3_capture::value_SQLITE_CONFIG_GETMUTEX;
+inline constexpr auto SQLITE_CONFIG_GETPCACHE = mwrap_sqlite3_capture::value_SQLITE_CONFIG_GETPCACHE;
+inline constexpr auto SQLITE_CONFIG_GETPCACHE2 = mwrap_sqlite3_capture::value_SQLITE_CONFIG_GETPCACHE2;
+inline constexpr auto SQLITE_CONFIG_HEAP = mwrap_sqlite3_capture::value_SQLITE_CONFIG_HEAP;
+inline constexpr auto SQLITE_CONFIG_LOG = mwrap_sqlite3_capture::value_SQLITE_CONFIG_LOG;
+inline constexpr auto SQLITE_CONFIG_LOOKASIDE = mwrap_sqlite3_capture::value_SQLITE_CONFIG_LOOKASIDE;
+inline constexpr auto SQLITE_CONFIG_MALLOC = mwrap_sqlite3_capture::value_SQLITE_CONFIG_MALLOC;
+inline constexpr auto SQLITE_CONFIG_MEMDB_MAXSIZE = mwrap_sqlite3_capture::value_SQLITE_CONFIG_MEMDB_MAXSIZE;
+inline constexpr auto SQLITE_CONFIG_MEMSTATUS = mwrap_sqlite3_capture::value_SQLITE_CONFIG_MEMSTATUS;
+inline constexpr auto SQLITE_CONFIG_MMAP_SIZE = mwrap_sqlite3_capture::value_SQLITE_CONFIG_MMAP_SIZE;
+inline constexpr auto SQLITE_CONFIG_MULTITHREAD = mwrap_sqlite3_capture::value_SQLITE_CONFIG_MULTITHREAD;
+inline constexpr auto SQLITE_CONFIG_MUTEX = mwrap_sqlite3_capture::value_SQLITE_CONFIG_MUTEX;
+inline constexpr auto SQLITE_CONFIG_PAGECACHE = mwrap_sqlite3_capture::value_SQLITE_CONFIG_PAGECACHE;
+inline constexpr auto SQLITE_CONFIG_PCACHE = mwrap_sqlite3_capture::value_SQLITE_CONFIG_PCACHE;
+inline constexpr auto SQLITE_CONFIG_PCACHE2 = mwrap_sqlite3_capture::value_SQLITE_CONFIG_PCACHE2;
+inline constexpr auto SQLITE_CONFIG_PCACHE_HDRSZ = mwrap_sqlite3_capture::value_SQLITE_CONFIG_PCACHE_HDRSZ;
+inline constexpr auto SQLITE_CONFIG_PMASZ = mwrap_sqlite3_capture::value_SQLITE_CONFIG_PMASZ;
+inline constexpr auto SQLITE_CONFIG_ROWID_IN_VIEW = mwrap_sqlite3_capture::value_SQLITE_CONFIG_ROWID_IN_VIEW;
+inline constexpr auto SQLITE_CONFIG_SCRATCH = mwrap_sqlite3_capture::value_SQLITE_CONFIG_SCRATCH;
+inline constexpr auto SQLITE_CONFIG_SERIALIZED = mwrap_sqlite3_capture::value_SQLITE_CONFIG_SERIALIZED;
+inline constexpr auto SQLITE_CONFIG_SINGLETHREAD = mwrap_sqlite3_capture::value_SQLITE_CONFIG_SINGLETHREAD;
+inline constexpr auto SQLITE_CONFIG_SMALL_MALLOC = mwrap_sqlite3_capture::value_SQLITE_CONFIG_SMALL_MALLOC;
+inline constexpr auto SQLITE_CONFIG_SORTERREF_SIZE = mwrap_sqlite3_capture::value_SQLITE_CONFIG_SORTERREF_SIZE;
+inline constexpr auto SQLITE_CONFIG_SQLLOG = mwrap_sqlite3_capture::value_SQLITE_CONFIG_SQLLOG;
+inline constexpr auto SQLITE_CONFIG_STMTJRNL_SPILL = mwrap_sqlite3_capture::value_SQLITE_CONFIG_STMTJRNL_SPILL;
+inline constexpr auto SQLITE_CONFIG_URI = mwrap_sqlite3_capture::value_SQLITE_CONFIG_URI;
+inline constexpr auto SQLITE_CONFIG_WIN32_HEAPSIZE = mwrap_sqlite3_capture::value_SQLITE_CONFIG_WIN32_HEAPSIZE;
+inline constexpr auto SQLITE_CONSTRAINT = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT;
+inline constexpr auto SQLITE_CONSTRAINT_CHECK = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_CHECK;
+inline constexpr auto SQLITE_CONSTRAINT_COMMITHOOK = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_COMMITHOOK;
+inline constexpr auto SQLITE_CONSTRAINT_DATATYPE = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_DATATYPE;
+inline constexpr auto SQLITE_CONSTRAINT_FOREIGNKEY = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_FOREIGNKEY;
+inline constexpr auto SQLITE_CONSTRAINT_FUNCTION = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_FUNCTION;
+inline constexpr auto SQLITE_CONSTRAINT_NOTNULL = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_NOTNULL;
+inline constexpr auto SQLITE_CONSTRAINT_PINNED = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_PINNED;
+inline constexpr auto SQLITE_CONSTRAINT_PRIMARYKEY = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_PRIMARYKEY;
+inline constexpr auto SQLITE_CONSTRAINT_ROWID = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_ROWID;
+inline constexpr auto SQLITE_CONSTRAINT_TRIGGER = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_TRIGGER;
+inline constexpr auto SQLITE_CONSTRAINT_UNIQUE = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_UNIQUE;
+inline constexpr auto SQLITE_CONSTRAINT_VTAB = mwrap_sqlite3_capture::value_SQLITE_CONSTRAINT_VTAB;
+inline constexpr auto SQLITE_COPY = mwrap_sqlite3_capture::value_SQLITE_COPY;
+inline constexpr auto SQLITE_CORRUPT = mwrap_sqlite3_capture::value_SQLITE_CORRUPT;
+inline constexpr auto SQLITE_CORRUPT_INDEX = mwrap_sqlite3_capture::value_SQLITE_CORRUPT_INDEX;
+inline constexpr auto SQLITE_CORRUPT_SEQUENCE = mwrap_sqlite3_capture::value_SQLITE_CORRUPT_SEQUENCE;
+inline constexpr auto SQLITE_CORRUPT_VTAB = mwrap_sqlite3_capture::value_SQLITE_CORRUPT_VTAB;
+inline constexpr auto SQLITE_CREATE_INDEX = mwrap_sqlite3_capture::value_SQLITE_CREATE_INDEX;
+inline constexpr auto SQLITE_CREATE_TABLE = mwrap_sqlite3_capture::value_SQLITE_CREATE_TABLE;
+inline constexpr auto SQLITE_CREATE_TEMP_INDEX = mwrap_sqlite3_capture::value_SQLITE_CREATE_TEMP_INDEX;
+inline constexpr auto SQLITE_CREATE_TEMP_TABLE = mwrap_sqlite3_capture::value_SQLITE_CREATE_TEMP_TABLE;
+inline constexpr auto SQLITE_CREATE_TEMP_TRIGGER = mwrap_sqlite3_capture::value_SQLITE_CREATE_TEMP_TRIGGER;
+inline constexpr auto SQLITE_CREATE_TEMP_VIEW = mwrap_sqlite3_capture::value_SQLITE_CREATE_TEMP_VIEW;
+inline constexpr auto SQLITE_CREATE_TRIGGER = mwrap_sqlite3_capture::value_SQLITE_CREATE_TRIGGER;
+inline constexpr auto SQLITE_CREATE_VIEW = mwrap_sqlite3_capture::value_SQLITE_CREATE_VIEW;
+inline constexpr auto SQLITE_CREATE_VTABLE = mwrap_sqlite3_capture::value_SQLITE_CREATE_VTABLE;
+inline constexpr auto SQLITE_DBCONFIG_DEFENSIVE = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_DEFENSIVE;
+inline constexpr auto SQLITE_DBCONFIG_DQS_DDL = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_DQS_DDL;
+inline constexpr auto SQLITE_DBCONFIG_DQS_DML = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_DQS_DML;
+inline constexpr auto SQLITE_DBCONFIG_ENABLE_FKEY = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_ENABLE_FKEY;
+inline constexpr auto SQLITE_DBCONFIG_ENABLE_FTS3_TOKENIZER = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_ENABLE_FTS3_TOKENIZER;
+inline constexpr auto SQLITE_DBCONFIG_ENABLE_LOAD_EXTENSION = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_ENABLE_LOAD_EXTENSION;
+inline constexpr auto SQLITE_DBCONFIG_ENABLE_QPSG = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_ENABLE_QPSG;
+inline constexpr auto SQLITE_DBCONFIG_ENABLE_TRIGGER = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_ENABLE_TRIGGER;
+inline constexpr auto SQLITE_DBCONFIG_ENABLE_VIEW = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_ENABLE_VIEW;
+inline constexpr auto SQLITE_DBCONFIG_LEGACY_ALTER_TABLE = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_LEGACY_ALTER_TABLE;
+inline constexpr auto SQLITE_DBCONFIG_LEGACY_FILE_FORMAT = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_LEGACY_FILE_FORMAT;
+inline constexpr auto SQLITE_DBCONFIG_LOOKASIDE = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_LOOKASIDE;
+inline constexpr auto SQLITE_DBCONFIG_MAINDBNAME = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_MAINDBNAME;
+inline constexpr auto SQLITE_DBCONFIG_MAX = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_MAX;
+inline constexpr auto SQLITE_DBCONFIG_NO_CKPT_ON_CLOSE = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_NO_CKPT_ON_CLOSE;
+inline constexpr auto SQLITE_DBCONFIG_RESET_DATABASE = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_RESET_DATABASE;
+inline constexpr auto SQLITE_DBCONFIG_REVERSE_SCANORDER = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_REVERSE_SCANORDER;
+inline constexpr auto SQLITE_DBCONFIG_STMT_SCANSTATUS = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_STMT_SCANSTATUS;
+inline constexpr auto SQLITE_DBCONFIG_TRIGGER_EQP = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_TRIGGER_EQP;
+inline constexpr auto SQLITE_DBCONFIG_TRUSTED_SCHEMA = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_TRUSTED_SCHEMA;
+inline constexpr auto SQLITE_DBCONFIG_WRITABLE_SCHEMA = mwrap_sqlite3_capture::value_SQLITE_DBCONFIG_WRITABLE_SCHEMA;
+inline constexpr auto SQLITE_DBSTATUS_CACHE_HIT = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_CACHE_HIT;
+inline constexpr auto SQLITE_DBSTATUS_CACHE_MISS = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_CACHE_MISS;
+inline constexpr auto SQLITE_DBSTATUS_CACHE_SPILL = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_CACHE_SPILL;
+inline constexpr auto SQLITE_DBSTATUS_CACHE_USED = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_CACHE_USED;
+inline constexpr auto SQLITE_DBSTATUS_CACHE_USED_SHARED = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_CACHE_USED_SHARED;
+inline constexpr auto SQLITE_DBSTATUS_CACHE_WRITE = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_CACHE_WRITE;
+inline constexpr auto SQLITE_DBSTATUS_DEFERRED_FKS = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_DEFERRED_FKS;
+inline constexpr auto SQLITE_DBSTATUS_LOOKASIDE_HIT = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_LOOKASIDE_HIT;
+inline constexpr auto SQLITE_DBSTATUS_LOOKASIDE_MISS_FULL = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_LOOKASIDE_MISS_FULL;
+inline constexpr auto SQLITE_DBSTATUS_LOOKASIDE_MISS_SIZE = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_LOOKASIDE_MISS_SIZE;
+inline constexpr auto SQLITE_DBSTATUS_LOOKASIDE_USED = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_LOOKASIDE_USED;
+inline constexpr auto SQLITE_DBSTATUS_MAX = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_MAX;
+inline constexpr auto SQLITE_DBSTATUS_SCHEMA_USED = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_SCHEMA_USED;
+inline constexpr auto SQLITE_DBSTATUS_STMT_USED = mwrap_sqlite3_capture::value_SQLITE_DBSTATUS_STMT_USED;
+inline constexpr auto SQLITE_DELETE = mwrap_sqlite3_capture::value_SQLITE_DELETE;
+inline constexpr auto SQLITE_DENY = mwrap_sqlite3_capture::value_SQLITE_DENY;
+inline constexpr auto SQLITE_DESERIALIZE_FREEONCLOSE = mwrap_sqlite3_capture::value_SQLITE_DESERIALIZE_FREEONCLOSE;
+inline constexpr auto SQLITE_DESERIALIZE_READONLY = mwrap_sqlite3_capture::value_SQLITE_DESERIALIZE_READONLY;
+inline constexpr auto SQLITE_DESERIALIZE_RESIZEABLE = mwrap_sqlite3_capture::value_SQLITE_DESERIALIZE_RESIZEABLE;
+inline constexpr auto SQLITE_DETACH = mwrap_sqlite3_capture::value_SQLITE_DETACH;
+inline constexpr auto SQLITE_DETERMINISTIC = mwrap_sqlite3_capture::value_SQLITE_DETERMINISTIC;
+inline constexpr auto SQLITE_DIRECTONLY = mwrap_sqlite3_capture::value_SQLITE_DIRECTONLY;
+inline constexpr auto SQLITE_DONE = mwrap_sqlite3_capture::value_SQLITE_DONE;
+inline constexpr auto SQLITE_DROP_INDEX = mwrap_sqlite3_capture::value_SQLITE_DROP_INDEX;
+inline constexpr auto SQLITE_DROP_TABLE = mwrap_sqlite3_capture::value_SQLITE_DROP_TABLE;
+inline constexpr auto SQLITE_DROP_TEMP_INDEX = mwrap_sqlite3_capture::value_SQLITE_DROP_TEMP_INDEX;
+inline constexpr auto SQLITE_DROP_TEMP_TABLE = mwrap_sqlite3_capture::value_SQLITE_DROP_TEMP_TABLE;
+inline constexpr auto SQLITE_DROP_TEMP_TRIGGER = mwrap_sqlite3_capture::value_SQLITE_DROP_TEMP_TRIGGER;
+inline constexpr auto SQLITE_DROP_TEMP_VIEW = mwrap_sqlite3_capture::value_SQLITE_DROP_TEMP_VIEW;
+inline constexpr auto SQLITE_DROP_TRIGGER = mwrap_sqlite3_capture::value_SQLITE_DROP_TRIGGER;
+inline constexpr auto SQLITE_DROP_VIEW = mwrap_sqlite3_capture::value_SQLITE_DROP_VIEW;
+inline constexpr auto SQLITE_DROP_VTABLE = mwrap_sqlite3_capture::value_SQLITE_DROP_VTABLE;
+inline constexpr auto SQLITE_EMPTY = mwrap_sqlite3_capture::value_SQLITE_EMPTY;
+inline constexpr auto SQLITE_ERROR = mwrap_sqlite3_capture::value_SQLITE_ERROR;
+inline constexpr auto SQLITE_ERROR_MISSING_COLLSEQ = mwrap_sqlite3_capture::value_SQLITE_ERROR_MISSING_COLLSEQ;
+inline constexpr auto SQLITE_ERROR_RETRY = mwrap_sqlite3_capture::value_SQLITE_ERROR_RETRY;
+inline constexpr auto SQLITE_ERROR_SNAPSHOT = mwrap_sqlite3_capture::value_SQLITE_ERROR_SNAPSHOT;
+inline constexpr auto SQLITE_FAIL = mwrap_sqlite3_capture::value_SQLITE_FAIL;
+inline constexpr auto SQLITE_FCNTL_BEGIN_ATOMIC_WRITE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_BEGIN_ATOMIC_WRITE;
+inline constexpr auto SQLITE_FCNTL_BUSYHANDLER = mwrap_sqlite3_capture::value_SQLITE_FCNTL_BUSYHANDLER;
+inline constexpr auto SQLITE_FCNTL_CHUNK_SIZE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_CHUNK_SIZE;
+inline constexpr auto SQLITE_FCNTL_CKPT_DONE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_CKPT_DONE;
+inline constexpr auto SQLITE_FCNTL_CKPT_START = mwrap_sqlite3_capture::value_SQLITE_FCNTL_CKPT_START;
+inline constexpr auto SQLITE_FCNTL_CKSM_FILE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_CKSM_FILE;
+inline constexpr auto SQLITE_FCNTL_COMMIT_ATOMIC_WRITE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_COMMIT_ATOMIC_WRITE;
+inline constexpr auto SQLITE_FCNTL_COMMIT_PHASETWO = mwrap_sqlite3_capture::value_SQLITE_FCNTL_COMMIT_PHASETWO;
+inline constexpr auto SQLITE_FCNTL_DATA_VERSION = mwrap_sqlite3_capture::value_SQLITE_FCNTL_DATA_VERSION;
+inline constexpr auto SQLITE_FCNTL_EXTERNAL_READER = mwrap_sqlite3_capture::value_SQLITE_FCNTL_EXTERNAL_READER;
+inline constexpr auto SQLITE_FCNTL_FILE_POINTER = mwrap_sqlite3_capture::value_SQLITE_FCNTL_FILE_POINTER;
+inline constexpr auto SQLITE_FCNTL_GET_LOCKPROXYFILE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_GET_LOCKPROXYFILE;
+inline constexpr auto SQLITE_FCNTL_HAS_MOVED = mwrap_sqlite3_capture::value_SQLITE_FCNTL_HAS_MOVED;
+inline constexpr auto SQLITE_FCNTL_JOURNAL_POINTER = mwrap_sqlite3_capture::value_SQLITE_FCNTL_JOURNAL_POINTER;
+inline constexpr auto SQLITE_FCNTL_LAST_ERRNO = mwrap_sqlite3_capture::value_SQLITE_FCNTL_LAST_ERRNO;
+inline constexpr auto SQLITE_FCNTL_LOCKSTATE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_LOCKSTATE;
+inline constexpr auto SQLITE_FCNTL_LOCK_TIMEOUT = mwrap_sqlite3_capture::value_SQLITE_FCNTL_LOCK_TIMEOUT;
+inline constexpr auto SQLITE_FCNTL_MMAP_SIZE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_MMAP_SIZE;
+inline constexpr auto SQLITE_FCNTL_OVERWRITE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_OVERWRITE;
+inline constexpr auto SQLITE_FCNTL_PDB = mwrap_sqlite3_capture::value_SQLITE_FCNTL_PDB;
+inline constexpr auto SQLITE_FCNTL_PERSIST_WAL = mwrap_sqlite3_capture::value_SQLITE_FCNTL_PERSIST_WAL;
+inline constexpr auto SQLITE_FCNTL_POWERSAFE_OVERWRITE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_POWERSAFE_OVERWRITE;
+inline constexpr auto SQLITE_FCNTL_PRAGMA = mwrap_sqlite3_capture::value_SQLITE_FCNTL_PRAGMA;
+inline constexpr auto SQLITE_FCNTL_RBU = mwrap_sqlite3_capture::value_SQLITE_FCNTL_RBU;
+inline constexpr auto SQLITE_FCNTL_RESERVE_BYTES = mwrap_sqlite3_capture::value_SQLITE_FCNTL_RESERVE_BYTES;
+inline constexpr auto SQLITE_FCNTL_RESET_CACHE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_RESET_CACHE;
+inline constexpr auto SQLITE_FCNTL_ROLLBACK_ATOMIC_WRITE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_ROLLBACK_ATOMIC_WRITE;
+inline constexpr auto SQLITE_FCNTL_SET_LOCKPROXYFILE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_SET_LOCKPROXYFILE;
+inline constexpr auto SQLITE_FCNTL_SIZE_HINT = mwrap_sqlite3_capture::value_SQLITE_FCNTL_SIZE_HINT;
+inline constexpr auto SQLITE_FCNTL_SIZE_LIMIT = mwrap_sqlite3_capture::value_SQLITE_FCNTL_SIZE_LIMIT;
+inline constexpr auto SQLITE_FCNTL_SYNC = mwrap_sqlite3_capture::value_SQLITE_FCNTL_SYNC;
+inline constexpr auto SQLITE_FCNTL_SYNC_OMITTED = mwrap_sqlite3_capture::value_SQLITE_FCNTL_SYNC_OMITTED;
+inline constexpr auto SQLITE_FCNTL_TEMPFILENAME = mwrap_sqlite3_capture::value_SQLITE_FCNTL_TEMPFILENAME;
+inline constexpr auto SQLITE_FCNTL_TRACE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_TRACE;
+inline constexpr auto SQLITE_FCNTL_VFSNAME = mwrap_sqlite3_capture::value_SQLITE_FCNTL_VFSNAME;
+inline constexpr auto SQLITE_FCNTL_VFS_POINTER = mwrap_sqlite3_capture::value_SQLITE_FCNTL_VFS_POINTER;
+inline constexpr auto SQLITE_FCNTL_WAL_BLOCK = mwrap_sqlite3_capture::value_SQLITE_FCNTL_WAL_BLOCK;
+inline constexpr auto SQLITE_FCNTL_WIN32_AV_RETRY = mwrap_sqlite3_capture::value_SQLITE_FCNTL_WIN32_AV_RETRY;
+inline constexpr auto SQLITE_FCNTL_WIN32_GET_HANDLE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_WIN32_GET_HANDLE;
+inline constexpr auto SQLITE_FCNTL_WIN32_SET_HANDLE = mwrap_sqlite3_capture::value_SQLITE_FCNTL_WIN32_SET_HANDLE;
+inline constexpr auto SQLITE_FCNTL_ZIPVFS = mwrap_sqlite3_capture::value_SQLITE_FCNTL_ZIPVFS;
+inline constexpr auto SQLITE_FLOAT = mwrap_sqlite3_capture::value_SQLITE_FLOAT;
+inline constexpr auto SQLITE_FORMAT = mwrap_sqlite3_capture::value_SQLITE_FORMAT;
+inline constexpr auto SQLITE_FULL = mwrap_sqlite3_capture::value_SQLITE_FULL;
+inline constexpr auto SQLITE_FUNCTION = mwrap_sqlite3_capture::value_SQLITE_FUNCTION;
+inline constexpr auto SQLITE_GET_LOCKPROXYFILE = mwrap_sqlite3_capture::value_SQLITE_GET_LOCKPROXYFILE;
+inline constexpr auto SQLITE_IGNORE = mwrap_sqlite3_capture::value_SQLITE_IGNORE;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_EQ = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_EQ;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_FUNCTION = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_FUNCTION;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_GE = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_GE;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_GLOB = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_GLOB;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_GT = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_GT;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_IS = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_IS;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_ISNOT = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_ISNOT;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_ISNOTNULL = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_ISNOTNULL;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_ISNULL = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_ISNULL;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_LE = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_LE;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_LIKE = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_LIKE;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_LIMIT = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_LIMIT;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_LT = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_LT;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_MATCH = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_MATCH;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_NE = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_NE;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_OFFSET = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_OFFSET;
+inline constexpr auto SQLITE_INDEX_CONSTRAINT_REGEXP = mwrap_sqlite3_capture::value_SQLITE_INDEX_CONSTRAINT_REGEXP;
+inline constexpr auto SQLITE_INDEX_SCAN_UNIQUE = mwrap_sqlite3_capture::value_SQLITE_INDEX_SCAN_UNIQUE;
+inline constexpr auto SQLITE_INNOCUOUS = mwrap_sqlite3_capture::value_SQLITE_INNOCUOUS;
+inline constexpr auto SQLITE_INSERT = mwrap_sqlite3_capture::value_SQLITE_INSERT;
+inline constexpr auto SQLITE_INTEGER = mwrap_sqlite3_capture::value_SQLITE_INTEGER;
+inline constexpr auto SQLITE_INTERNAL = mwrap_sqlite3_capture::value_SQLITE_INTERNAL;
+inline constexpr auto SQLITE_INTERRUPT = mwrap_sqlite3_capture::value_SQLITE_INTERRUPT;
+inline constexpr auto SQLITE_IOCAP_ATOMIC = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC;
+inline constexpr auto SQLITE_IOCAP_ATOMIC16K = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC16K;
+inline constexpr auto SQLITE_IOCAP_ATOMIC1K = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC1K;
+inline constexpr auto SQLITE_IOCAP_ATOMIC2K = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC2K;
+inline constexpr auto SQLITE_IOCAP_ATOMIC32K = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC32K;
+inline constexpr auto SQLITE_IOCAP_ATOMIC4K = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC4K;
+inline constexpr auto SQLITE_IOCAP_ATOMIC512 = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC512;
+inline constexpr auto SQLITE_IOCAP_ATOMIC64K = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC64K;
+inline constexpr auto SQLITE_IOCAP_ATOMIC8K = mwrap_sqlite3_capture::value_SQLITE_IOCAP_ATOMIC8K;
+inline constexpr auto SQLITE_IOCAP_BATCH_ATOMIC = mwrap_sqlite3_capture::value_SQLITE_IOCAP_BATCH_ATOMIC;
+inline constexpr auto SQLITE_IOCAP_IMMUTABLE = mwrap_sqlite3_capture::value_SQLITE_IOCAP_IMMUTABLE;
+inline constexpr auto SQLITE_IOCAP_POWERSAFE_OVERWRITE = mwrap_sqlite3_capture::value_SQLITE_IOCAP_POWERSAFE_OVERWRITE;
+inline constexpr auto SQLITE_IOCAP_SAFE_APPEND = mwrap_sqlite3_capture::value_SQLITE_IOCAP_SAFE_APPEND;
+inline constexpr auto SQLITE_IOCAP_SEQUENTIAL = mwrap_sqlite3_capture::value_SQLITE_IOCAP_SEQUENTIAL;
+inline constexpr auto SQLITE_IOCAP_UNDELETABLE_WHEN_OPEN = mwrap_sqlite3_capture::value_SQLITE_IOCAP_UNDELETABLE_WHEN_OPEN;
+inline constexpr auto SQLITE_IOERR = mwrap_sqlite3_capture::value_SQLITE_IOERR;
+inline constexpr auto SQLITE_IOERR_ACCESS = mwrap_sqlite3_capture::value_SQLITE_IOERR_ACCESS;
+inline constexpr auto SQLITE_IOERR_AUTH = mwrap_sqlite3_capture::value_SQLITE_IOERR_AUTH;
+inline constexpr auto SQLITE_IOERR_BEGIN_ATOMIC = mwrap_sqlite3_capture::value_SQLITE_IOERR_BEGIN_ATOMIC;
+inline constexpr auto SQLITE_IOERR_BLOCKED = mwrap_sqlite3_capture::value_SQLITE_IOERR_BLOCKED;
+inline constexpr auto SQLITE_IOERR_CHECKRESERVEDLOCK = mwrap_sqlite3_capture::value_SQLITE_IOERR_CHECKRESERVEDLOCK;
+inline constexpr auto SQLITE_IOERR_CLOSE = mwrap_sqlite3_capture::value_SQLITE_IOERR_CLOSE;
+inline constexpr auto SQLITE_IOERR_COMMIT_ATOMIC = mwrap_sqlite3_capture::value_SQLITE_IOERR_COMMIT_ATOMIC;
+inline constexpr auto SQLITE_IOERR_CONVPATH = mwrap_sqlite3_capture::value_SQLITE_IOERR_CONVPATH;
+inline constexpr auto SQLITE_IOERR_CORRUPTFS = mwrap_sqlite3_capture::value_SQLITE_IOERR_CORRUPTFS;
+inline constexpr auto SQLITE_IOERR_DATA = mwrap_sqlite3_capture::value_SQLITE_IOERR_DATA;
+inline constexpr auto SQLITE_IOERR_DELETE = mwrap_sqlite3_capture::value_SQLITE_IOERR_DELETE;
+inline constexpr auto SQLITE_IOERR_DELETE_NOENT = mwrap_sqlite3_capture::value_SQLITE_IOERR_DELETE_NOENT;
+inline constexpr auto SQLITE_IOERR_DIR_CLOSE = mwrap_sqlite3_capture::value_SQLITE_IOERR_DIR_CLOSE;
+inline constexpr auto SQLITE_IOERR_DIR_FSYNC = mwrap_sqlite3_capture::value_SQLITE_IOERR_DIR_FSYNC;
+inline constexpr auto SQLITE_IOERR_FSTAT = mwrap_sqlite3_capture::value_SQLITE_IOERR_FSTAT;
+inline constexpr auto SQLITE_IOERR_FSYNC = mwrap_sqlite3_capture::value_SQLITE_IOERR_FSYNC;
+inline constexpr auto SQLITE_IOERR_GETTEMPPATH = mwrap_sqlite3_capture::value_SQLITE_IOERR_GETTEMPPATH;
+inline constexpr auto SQLITE_IOERR_IN_PAGE = mwrap_sqlite3_capture::value_SQLITE_IOERR_IN_PAGE;
+inline constexpr auto SQLITE_IOERR_LOCK = mwrap_sqlite3_capture::value_SQLITE_IOERR_LOCK;
+inline constexpr auto SQLITE_IOERR_MMAP = mwrap_sqlite3_capture::value_SQLITE_IOERR_MMAP;
+inline constexpr auto SQLITE_IOERR_NOMEM = mwrap_sqlite3_capture::value_SQLITE_IOERR_NOMEM;
+inline constexpr auto SQLITE_IOERR_RDLOCK = mwrap_sqlite3_capture::value_SQLITE_IOERR_RDLOCK;
+inline constexpr auto SQLITE_IOERR_READ = mwrap_sqlite3_capture::value_SQLITE_IOERR_READ;
+inline constexpr auto SQLITE_IOERR_ROLLBACK_ATOMIC = mwrap_sqlite3_capture::value_SQLITE_IOERR_ROLLBACK_ATOMIC;
+inline constexpr auto SQLITE_IOERR_SEEK = mwrap_sqlite3_capture::value_SQLITE_IOERR_SEEK;
+inline constexpr auto SQLITE_IOERR_SHMLOCK = mwrap_sqlite3_capture::value_SQLITE_IOERR_SHMLOCK;
+inline constexpr auto SQLITE_IOERR_SHMMAP = mwrap_sqlite3_capture::value_SQLITE_IOERR_SHMMAP;
+inline constexpr auto SQLITE_IOERR_SHMOPEN = mwrap_sqlite3_capture::value_SQLITE_IOERR_SHMOPEN;
+inline constexpr auto SQLITE_IOERR_SHMSIZE = mwrap_sqlite3_capture::value_SQLITE_IOERR_SHMSIZE;
+inline constexpr auto SQLITE_IOERR_SHORT_READ = mwrap_sqlite3_capture::value_SQLITE_IOERR_SHORT_READ;
+inline constexpr auto SQLITE_IOERR_TRUNCATE = mwrap_sqlite3_capture::value_SQLITE_IOERR_TRUNCATE;
+inline constexpr auto SQLITE_IOERR_UNLOCK = mwrap_sqlite3_capture::value_SQLITE_IOERR_UNLOCK;
+inline constexpr auto SQLITE_IOERR_VNODE = mwrap_sqlite3_capture::value_SQLITE_IOERR_VNODE;
+inline constexpr auto SQLITE_IOERR_WRITE = mwrap_sqlite3_capture::value_SQLITE_IOERR_WRITE;
+inline constexpr auto SQLITE_LAST_ERRNO = mwrap_sqlite3_capture::value_SQLITE_LAST_ERRNO;
+inline constexpr auto SQLITE_LIMIT_ATTACHED = mwrap_sqlite3_capture::value_SQLITE_LIMIT_ATTACHED;
+inline constexpr auto SQLITE_LIMIT_COLUMN = mwrap_sqlite3_capture::value_SQLITE_LIMIT_COLUMN;
+inline constexpr auto SQLITE_LIMIT_COMPOUND_SELECT = mwrap_sqlite3_capture::value_SQLITE_LIMIT_COMPOUND_SELECT;
+inline constexpr auto SQLITE_LIMIT_EXPR_DEPTH = mwrap_sqlite3_capture::value_SQLITE_LIMIT_EXPR_DEPTH;
+inline constexpr auto SQLITE_LIMIT_FUNCTION_ARG = mwrap_sqlite3_capture::value_SQLITE_LIMIT_FUNCTION_ARG;
+inline constexpr auto SQLITE_LIMIT_LENGTH = mwrap_sqlite3_capture::value_SQLITE_LIMIT_LENGTH;
+inline constexpr auto SQLITE_LIMIT_LIKE_PATTERN_LENGTH = mwrap_sqlite3_capture::value_SQLITE_LIMIT_LIKE_PATTERN_LENGTH;
+inline constexpr auto SQLITE_LIMIT_SQL_LENGTH = mwrap_sqlite3_capture::value_SQLITE_LIMIT_SQL_LENGTH;
+inline constexpr auto SQLITE_LIMIT_TRIGGER_DEPTH = mwrap_sqlite3_capture::value_SQLITE_LIMIT_TRIGGER_DEPTH;
+inline constexpr auto SQLITE_LIMIT_VARIABLE_NUMBER = mwrap_sqlite3_capture::value_SQLITE_LIMIT_VARIABLE_NUMBER;
+inline constexpr auto SQLITE_LIMIT_VDBE_OP = mwrap_sqlite3_capture::value_SQLITE_LIMIT_VDBE_OP;
+inline constexpr auto SQLITE_LIMIT_WORKER_THREADS = mwrap_sqlite3_capture::value_SQLITE_LIMIT_WORKER_THREADS;
+inline constexpr auto SQLITE_LOCKED = mwrap_sqlite3_capture::value_SQLITE_LOCKED;
+inline constexpr auto SQLITE_LOCKED_SHAREDCACHE = mwrap_sqlite3_capture::value_SQLITE_LOCKED_SHAREDCACHE;
+inline constexpr auto SQLITE_LOCKED_VTAB = mwrap_sqlite3_capture::value_SQLITE_LOCKED_VTAB;
+inline constexpr auto SQLITE_LOCK_EXCLUSIVE = mwrap_sqlite3_capture::value_SQLITE_LOCK_EXCLUSIVE;
+inline constexpr auto SQLITE_LOCK_NONE = mwrap_sqlite3_capture::value_SQLITE_LOCK_NONE;
+inline constexpr auto SQLITE_LOCK_PENDING = mwrap_sqlite3_capture::value_SQLITE_LOCK_PENDING;
+inline constexpr auto SQLITE_LOCK_RESERVED = mwrap_sqlite3_capture::value_SQLITE_LOCK_RESERVED;
+inline constexpr auto SQLITE_LOCK_SHARED = mwrap_sqlite3_capture::value_SQLITE_LOCK_SHARED;
+inline constexpr auto SQLITE_MISMATCH = mwrap_sqlite3_capture::value_SQLITE_MISMATCH;
+inline constexpr auto SQLITE_MISUSE = mwrap_sqlite3_capture::value_SQLITE_MISUSE;
+inline constexpr auto SQLITE_MUTEX_FAST = mwrap_sqlite3_capture::value_SQLITE_MUTEX_FAST;
+inline constexpr auto SQLITE_MUTEX_RECURSIVE = mwrap_sqlite3_capture::value_SQLITE_MUTEX_RECURSIVE;
+inline constexpr auto SQLITE_MUTEX_STATIC_APP1 = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_APP1;
+inline constexpr auto SQLITE_MUTEX_STATIC_APP2 = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_APP2;
+inline constexpr auto SQLITE_MUTEX_STATIC_APP3 = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_APP3;
+inline constexpr auto SQLITE_MUTEX_STATIC_LRU = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_LRU;
+inline constexpr auto SQLITE_MUTEX_STATIC_LRU2 = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_LRU2;
+inline constexpr auto SQLITE_MUTEX_STATIC_MAIN = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_MAIN;
+inline constexpr auto SQLITE_MUTEX_STATIC_MASTER = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_MASTER;
+inline constexpr auto SQLITE_MUTEX_STATIC_MEM = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_MEM;
+inline constexpr auto SQLITE_MUTEX_STATIC_MEM2 = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_MEM2;
+inline constexpr auto SQLITE_MUTEX_STATIC_OPEN = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_OPEN;
+inline constexpr auto SQLITE_MUTEX_STATIC_PMEM = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_PMEM;
+inline constexpr auto SQLITE_MUTEX_STATIC_PRNG = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_PRNG;
+inline constexpr auto SQLITE_MUTEX_STATIC_VFS1 = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_VFS1;
+inline constexpr auto SQLITE_MUTEX_STATIC_VFS2 = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_VFS2;
+inline constexpr auto SQLITE_MUTEX_STATIC_VFS3 = mwrap_sqlite3_capture::value_SQLITE_MUTEX_STATIC_VFS3;
+inline constexpr auto SQLITE_NOLFS = mwrap_sqlite3_capture::value_SQLITE_NOLFS;
+inline constexpr auto SQLITE_NOMEM = mwrap_sqlite3_capture::value_SQLITE_NOMEM;
+inline constexpr auto SQLITE_NOTADB = mwrap_sqlite3_capture::value_SQLITE_NOTADB;
+inline constexpr auto SQLITE_NOTFOUND = mwrap_sqlite3_capture::value_SQLITE_NOTFOUND;
+inline constexpr auto SQLITE_NOTICE = mwrap_sqlite3_capture::value_SQLITE_NOTICE;
+inline constexpr auto SQLITE_NOTICE_RBU = mwrap_sqlite3_capture::value_SQLITE_NOTICE_RBU;
+inline constexpr auto SQLITE_NOTICE_RECOVER_ROLLBACK = mwrap_sqlite3_capture::value_SQLITE_NOTICE_RECOVER_ROLLBACK;
+inline constexpr auto SQLITE_NOTICE_RECOVER_WAL = mwrap_sqlite3_capture::value_SQLITE_NOTICE_RECOVER_WAL;
+inline constexpr auto SQLITE_NULL = mwrap_sqlite3_capture::value_SQLITE_NULL;
+inline constexpr auto SQLITE_OK = mwrap_sqlite3_capture::value_SQLITE_OK;
+inline constexpr auto SQLITE_OK_LOAD_PERMANENTLY = mwrap_sqlite3_capture::value_SQLITE_OK_LOAD_PERMANENTLY;
+inline constexpr auto SQLITE_OK_SYMLINK = mwrap_sqlite3_capture::value_SQLITE_OK_SYMLINK;
+inline constexpr auto SQLITE_OPEN_AUTOPROXY = mwrap_sqlite3_capture::value_SQLITE_OPEN_AUTOPROXY;
+inline constexpr auto SQLITE_OPEN_CREATE = mwrap_sqlite3_capture::value_SQLITE_OPEN_CREATE;
+inline constexpr auto SQLITE_OPEN_DELETEONCLOSE = mwrap_sqlite3_capture::value_SQLITE_OPEN_DELETEONCLOSE;
+inline constexpr auto SQLITE_OPEN_EXCLUSIVE = mwrap_sqlite3_capture::value_SQLITE_OPEN_EXCLUSIVE;
+inline constexpr auto SQLITE_OPEN_EXRESCODE = mwrap_sqlite3_capture::value_SQLITE_OPEN_EXRESCODE;
+inline constexpr auto SQLITE_OPEN_FULLMUTEX = mwrap_sqlite3_capture::value_SQLITE_OPEN_FULLMUTEX;
+inline constexpr auto SQLITE_OPEN_MAIN_DB = mwrap_sqlite3_capture::value_SQLITE_OPEN_MAIN_DB;
+inline constexpr auto SQLITE_OPEN_MAIN_JOURNAL = mwrap_sqlite3_capture::value_SQLITE_OPEN_MAIN_JOURNAL;
+inline constexpr auto SQLITE_OPEN_MASTER_JOURNAL = mwrap_sqlite3_capture::value_SQLITE_OPEN_MASTER_JOURNAL;
+inline constexpr auto SQLITE_OPEN_MEMORY = mwrap_sqlite3_capture::value_SQLITE_OPEN_MEMORY;
+inline constexpr auto SQLITE_OPEN_NOFOLLOW = mwrap_sqlite3_capture::value_SQLITE_OPEN_NOFOLLOW;
+inline constexpr auto SQLITE_OPEN_NOMUTEX = mwrap_sqlite3_capture::value_SQLITE_OPEN_NOMUTEX;
+inline constexpr auto SQLITE_OPEN_PRIVATECACHE = mwrap_sqlite3_capture::value_SQLITE_OPEN_PRIVATECACHE;
+inline constexpr auto SQLITE_OPEN_READONLY = mwrap_sqlite3_capture::value_SQLITE_OPEN_READONLY;
+inline constexpr auto SQLITE_OPEN_READWRITE = mwrap_sqlite3_capture::value_SQLITE_OPEN_READWRITE;
+inline constexpr auto SQLITE_OPEN_SHAREDCACHE = mwrap_sqlite3_capture::value_SQLITE_OPEN_SHAREDCACHE;
+inline constexpr auto SQLITE_OPEN_SUBJOURNAL = mwrap_sqlite3_capture::value_SQLITE_OPEN_SUBJOURNAL;
+inline constexpr auto SQLITE_OPEN_SUPER_JOURNAL = mwrap_sqlite3_capture::value_SQLITE_OPEN_SUPER_JOURNAL;
+inline constexpr auto SQLITE_OPEN_TEMP_DB = mwrap_sqlite3_capture::value_SQLITE_OPEN_TEMP_DB;
+inline constexpr auto SQLITE_OPEN_TEMP_JOURNAL = mwrap_sqlite3_capture::value_SQLITE_OPEN_TEMP_JOURNAL;
+inline constexpr auto SQLITE_OPEN_TRANSIENT_DB = mwrap_sqlite3_capture::value_SQLITE_OPEN_TRANSIENT_DB;
+inline constexpr auto SQLITE_OPEN_URI = mwrap_sqlite3_capture::value_SQLITE_OPEN_URI;
+inline constexpr auto SQLITE_OPEN_WAL = mwrap_sqlite3_capture::value_SQLITE_OPEN_WAL;
+inline constexpr auto SQLITE_PERM = mwrap_sqlite3_capture::value_SQLITE_PERM;
+inline constexpr auto SQLITE_PRAGMA = mwrap_sqlite3_capture::value_SQLITE_PRAGMA;
+inline constexpr auto SQLITE_PREPARE_NORMALIZE = mwrap_sqlite3_capture::value_SQLITE_PREPARE_NORMALIZE;
+inline constexpr auto SQLITE_PREPARE_NO_VTAB = mwrap_sqlite3_capture::value_SQLITE_PREPARE_NO_VTAB;
+inline constexpr auto SQLITE_PREPARE_PERSISTENT = mwrap_sqlite3_capture::value_SQLITE_PREPARE_PERSISTENT;
+inline constexpr auto SQLITE_PROTOCOL = mwrap_sqlite3_capture::value_SQLITE_PROTOCOL;
+inline constexpr auto SQLITE_RANGE = mwrap_sqlite3_capture::value_SQLITE_RANGE;
+inline constexpr auto SQLITE_READ = mwrap_sqlite3_capture::value_SQLITE_READ;
+inline constexpr auto SQLITE_READONLY = mwrap_sqlite3_capture::value_SQLITE_READONLY;
+inline constexpr auto SQLITE_READONLY_CANTINIT = mwrap_sqlite3_capture::value_SQLITE_READONLY_CANTINIT;
+inline constexpr auto SQLITE_READONLY_CANTLOCK = mwrap_sqlite3_capture::value_SQLITE_READONLY_CANTLOCK;
+inline constexpr auto SQLITE_READONLY_DBMOVED = mwrap_sqlite3_capture::value_SQLITE_READONLY_DBMOVED;
+inline constexpr auto SQLITE_READONLY_DIRECTORY = mwrap_sqlite3_capture::value_SQLITE_READONLY_DIRECTORY;
+inline constexpr auto SQLITE_READONLY_RECOVERY = mwrap_sqlite3_capture::value_SQLITE_READONLY_RECOVERY;
+inline constexpr auto SQLITE_READONLY_ROLLBACK = mwrap_sqlite3_capture::value_SQLITE_READONLY_ROLLBACK;
+inline constexpr auto SQLITE_RECURSIVE = mwrap_sqlite3_capture::value_SQLITE_RECURSIVE;
+inline constexpr auto SQLITE_REINDEX = mwrap_sqlite3_capture::value_SQLITE_REINDEX;
+inline constexpr auto SQLITE_REPLACE = mwrap_sqlite3_capture::value_SQLITE_REPLACE;
+inline constexpr auto SQLITE_RESULT_SUBTYPE = mwrap_sqlite3_capture::value_SQLITE_RESULT_SUBTYPE;
+inline constexpr auto SQLITE_ROLLBACK = mwrap_sqlite3_capture::value_SQLITE_ROLLBACK;
+inline constexpr auto SQLITE_ROW = mwrap_sqlite3_capture::value_SQLITE_ROW;
+inline constexpr auto SQLITE_SAVEPOINT = mwrap_sqlite3_capture::value_SQLITE_SAVEPOINT;
+inline constexpr auto SQLITE_SCANSTAT_COMPLEX = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_COMPLEX;
+inline constexpr auto SQLITE_SCANSTAT_EST = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_EST;
+inline constexpr auto SQLITE_SCANSTAT_EXPLAIN = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_EXPLAIN;
+inline constexpr auto SQLITE_SCANSTAT_NAME = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_NAME;
+inline constexpr auto SQLITE_SCANSTAT_NCYCLE = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_NCYCLE;
+inline constexpr auto SQLITE_SCANSTAT_NLOOP = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_NLOOP;
+inline constexpr auto SQLITE_SCANSTAT_NVISIT = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_NVISIT;
+inline constexpr auto SQLITE_SCANSTAT_PARENTID = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_PARENTID;
+inline constexpr auto SQLITE_SCANSTAT_SELECTID = mwrap_sqlite3_capture::value_SQLITE_SCANSTAT_SELECTID;
+inline constexpr auto SQLITE_SCHEMA = mwrap_sqlite3_capture::value_SQLITE_SCHEMA;
+inline constexpr auto SQLITE_SELECT = mwrap_sqlite3_capture::value_SQLITE_SELECT;
+inline constexpr auto SQLITE_SERIALIZE_NOCOPY = mwrap_sqlite3_capture::value_SQLITE_SERIALIZE_NOCOPY;
+inline constexpr auto SQLITE_SET_LOCKPROXYFILE = mwrap_sqlite3_capture::value_SQLITE_SET_LOCKPROXYFILE;
+inline constexpr auto SQLITE_SHM_EXCLUSIVE = mwrap_sqlite3_capture::value_SQLITE_SHM_EXCLUSIVE;
+inline constexpr auto SQLITE_SHM_LOCK = mwrap_sqlite3_capture::value_SQLITE_SHM_LOCK;
+inline constexpr auto SQLITE_SHM_NLOCK = mwrap_sqlite3_capture::value_SQLITE_SHM_NLOCK;
+inline constexpr auto SQLITE_SHM_SHARED = mwrap_sqlite3_capture::value_SQLITE_SHM_SHARED;
+inline constexpr auto SQLITE_SHM_UNLOCK = mwrap_sqlite3_capture::value_SQLITE_SHM_UNLOCK;
+inline constexpr auto SQLITE_SOURCE_ID = mwrap_sqlite3_capture::value_SQLITE_SOURCE_ID;
+inline constexpr sqlite3_destructor_type SQLITE_STATIC = mwrap_sqlite3_capture::value_SQLITE_STATIC;
+inline constexpr auto SQLITE_STATUS_MALLOC_COUNT = mwrap_sqlite3_capture::value_SQLITE_STATUS_MALLOC_COUNT;
+inline constexpr auto SQLITE_STATUS_MALLOC_SIZE = mwrap_sqlite3_capture::value_SQLITE_STATUS_MALLOC_SIZE;
+inline constexpr auto SQLITE_STATUS_MEMORY_USED = mwrap_sqlite3_capture::value_SQLITE_STATUS_MEMORY_USED;
+inline constexpr auto SQLITE_STATUS_PAGECACHE_OVERFLOW = mwrap_sqlite3_capture::value_SQLITE_STATUS_PAGECACHE_OVERFLOW;
+inline constexpr auto SQLITE_STATUS_PAGECACHE_SIZE = mwrap_sqlite3_capture::value_SQLITE_STATUS_PAGECACHE_SIZE;
+inline constexpr auto SQLITE_STATUS_PAGECACHE_USED = mwrap_sqlite3_capture::value_SQLITE_STATUS_PAGECACHE_USED;
+inline constexpr auto SQLITE_STATUS_PARSER_STACK = mwrap_sqlite3_capture::value_SQLITE_STATUS_PARSER_STACK;
+inline constexpr auto SQLITE_STATUS_SCRATCH_OVERFLOW = mwrap_sqlite3_capture::value_SQLITE_STATUS_SCRATCH_OVERFLOW;
+inline constexpr auto SQLITE_STATUS_SCRATCH_SIZE = mwrap_sqlite3_capture::value_SQLITE_STATUS_SCRATCH_SIZE;
+inline constexpr auto SQLITE_STATUS_SCRATCH_USED = mwrap_sqlite3_capture::value_SQLITE_STATUS_SCRATCH_USED;
+inline constexpr auto SQLITE_STMTSTATUS_AUTOINDEX = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_AUTOINDEX;
+inline constexpr auto SQLITE_STMTSTATUS_FILTER_HIT = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_FILTER_HIT;
+inline constexpr auto SQLITE_STMTSTATUS_FILTER_MISS = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_FILTER_MISS;
+inline constexpr auto SQLITE_STMTSTATUS_FULLSCAN_STEP = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_FULLSCAN_STEP;
+inline constexpr auto SQLITE_STMTSTATUS_MEMUSED = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_MEMUSED;
+inline constexpr auto SQLITE_STMTSTATUS_REPREPARE = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_REPREPARE;
+inline constexpr auto SQLITE_STMTSTATUS_RUN = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_RUN;
+inline constexpr auto SQLITE_STMTSTATUS_SORT = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_SORT;
+inline constexpr auto SQLITE_STMTSTATUS_VM_STEP = mwrap_sqlite3_capture::value_SQLITE_STMTSTATUS_VM_STEP;
+inline constexpr auto SQLITE_SUBTYPE = mwrap_sqlite3_capture::value_SQLITE_SUBTYPE;
+inline constexpr auto SQLITE_SYNC_DATAONLY = mwrap_sqlite3_capture::value_SQLITE_SYNC_DATAONLY;
+inline constexpr auto SQLITE_SYNC_FULL = mwrap_sqlite3_capture::value_SQLITE_SYNC_FULL;
+inline constexpr auto SQLITE_SYNC_NORMAL = mwrap_sqlite3_capture::value_SQLITE_SYNC_NORMAL;
+inline constexpr auto SQLITE_TESTCTRL_ALWAYS = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_ALWAYS;
+inline constexpr auto SQLITE_TESTCTRL_ASSERT = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_ASSERT;
+inline constexpr auto SQLITE_TESTCTRL_BENIGN_MALLOC_HOOKS = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_BENIGN_MALLOC_HOOKS;
+inline constexpr auto SQLITE_TESTCTRL_BITVEC_TEST = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_BITVEC_TEST;
+inline constexpr auto SQLITE_TESTCTRL_BYTEORDER = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_BYTEORDER;
+inline constexpr auto SQLITE_TESTCTRL_EXPLAIN_STMT = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_EXPLAIN_STMT;
+inline constexpr auto SQLITE_TESTCTRL_EXTRA_SCHEMA_CHECKS = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_EXTRA_SCHEMA_CHECKS;
+inline constexpr auto SQLITE_TESTCTRL_FAULT_INSTALL = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_FAULT_INSTALL;
+inline constexpr auto SQLITE_TESTCTRL_FIRST = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_FIRST;
+inline constexpr auto SQLITE_TESTCTRL_FK_NO_ACTION = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_FK_NO_ACTION;
+inline constexpr auto SQLITE_TESTCTRL_IMPOSTER = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_IMPOSTER;
+inline constexpr auto SQLITE_TESTCTRL_INTERNAL_FUNCTIONS = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_INTERNAL_FUNCTIONS;
+inline constexpr auto SQLITE_TESTCTRL_ISINIT = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_ISINIT;
+inline constexpr auto SQLITE_TESTCTRL_ISKEYWORD = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_ISKEYWORD;
+inline constexpr auto SQLITE_TESTCTRL_JSON_SELFCHECK = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_JSON_SELFCHECK;
+inline constexpr auto SQLITE_TESTCTRL_LAST = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_LAST;
+inline constexpr auto SQLITE_TESTCTRL_LOCALTIME_FAULT = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_LOCALTIME_FAULT;
+inline constexpr auto SQLITE_TESTCTRL_LOGEST = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_LOGEST;
+inline constexpr auto SQLITE_TESTCTRL_NEVER_CORRUPT = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_NEVER_CORRUPT;
+inline constexpr auto SQLITE_TESTCTRL_ONCE_RESET_THRESHOLD = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_ONCE_RESET_THRESHOLD;
+inline constexpr auto SQLITE_TESTCTRL_OPTIMIZATIONS = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_OPTIMIZATIONS;
+inline constexpr auto SQLITE_TESTCTRL_PARSER_COVERAGE = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_PARSER_COVERAGE;
+inline constexpr auto SQLITE_TESTCTRL_PENDING_BYTE = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_PENDING_BYTE;
+inline constexpr auto SQLITE_TESTCTRL_PRNG_RESET = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_PRNG_RESET;
+inline constexpr auto SQLITE_TESTCTRL_PRNG_RESTORE = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_PRNG_RESTORE;
+inline constexpr auto SQLITE_TESTCTRL_PRNG_SAVE = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_PRNG_SAVE;
+inline constexpr auto SQLITE_TESTCTRL_PRNG_SEED = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_PRNG_SEED;
+inline constexpr auto SQLITE_TESTCTRL_RESERVE = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_RESERVE;
+inline constexpr auto SQLITE_TESTCTRL_RESULT_INTREAL = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_RESULT_INTREAL;
+inline constexpr auto SQLITE_TESTCTRL_SCRATCHMALLOC = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_SCRATCHMALLOC;
+inline constexpr auto SQLITE_TESTCTRL_SEEK_COUNT = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_SEEK_COUNT;
+inline constexpr auto SQLITE_TESTCTRL_SORTER_MMAP = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_SORTER_MMAP;
+inline constexpr auto SQLITE_TESTCTRL_TRACEFLAGS = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_TRACEFLAGS;
+inline constexpr auto SQLITE_TESTCTRL_TUNE = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_TUNE;
+inline constexpr auto SQLITE_TESTCTRL_USELONGDOUBLE = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_USELONGDOUBLE;
+inline constexpr auto SQLITE_TESTCTRL_VDBE_COVERAGE = mwrap_sqlite3_capture::value_SQLITE_TESTCTRL_VDBE_COVERAGE;
+inline constexpr auto SQLITE_TEXT = mwrap_sqlite3_capture::value_SQLITE_TEXT;
+inline constexpr auto SQLITE_TOOBIG = mwrap_sqlite3_capture::value_SQLITE_TOOBIG;
+inline constexpr auto SQLITE_TRACE_CLOSE = mwrap_sqlite3_capture::value_SQLITE_TRACE_CLOSE;
+inline constexpr auto SQLITE_TRACE_PROFILE = mwrap_sqlite3_capture::value_SQLITE_TRACE_PROFILE;
+inline constexpr auto SQLITE_TRACE_ROW = mwrap_sqlite3_capture::value_SQLITE_TRACE_ROW;
+inline constexpr auto SQLITE_TRACE_STMT = mwrap_sqlite3_capture::value_SQLITE_TRACE_STMT;
+inline constexpr auto SQLITE_TRANSACTION = mwrap_sqlite3_capture::value_SQLITE_TRANSACTION;
+// Not a constant expression (an integer cast to a pointer): a constant initialized at load.
+inline const sqlite3_destructor_type SQLITE_TRANSIENT = mwrap_sqlite3_capture::value_SQLITE_TRANSIENT;
+inline constexpr auto SQLITE_TXN_NONE = mwrap_sqlite3_capture::value_SQLITE_TXN_NONE;
+inline constexpr auto SQLITE_TXN_READ = mwrap_sqlite3_capture::value_SQLITE_TXN_READ;
+inline constexpr auto SQLITE_TXN_WRITE = mwrap_sqlite3_capture::value_SQLITE_TXN_WRITE;
+inline constexpr auto SQLITE_UPDATE = mwrap_sqlite3_capture::value_SQLITE_UPDATE;
+inline constexpr auto SQLITE_UTF16 = mwrap_sqlite3_capture::value_SQLITE_UTF16;
+inline constexpr auto SQLITE_UTF16BE = mwrap_sqlite3_capture::value_SQLITE_UTF16BE;
+inline constexpr auto SQLITE_UTF16LE = mwrap_sqlite3_capture::value_SQLITE_UTF16LE;
+inline constexpr auto SQLITE_UTF16_ALIGNED = mwrap_sqlite3_capture::value_SQLITE_UTF16_ALIGNED;
+inline constexpr auto SQLITE_UTF8 = mwrap_sqlite3_capture::value_SQLITE_UTF8;
+inline constexpr auto SQLITE_VERSION = mwrap_sqlite3_capture::value_SQLITE_VERSION;
+inline constexpr auto SQLITE_VERSION_NUMBER = mwrap_sqlite3_capture::value_SQLITE_VERSION_NUMBER;
+inline constexpr auto SQLITE_VTAB_CONSTRAINT_SUPPORT = mwrap_sqlite3_capture::value_SQLITE_VTAB_CONSTRAINT_SUPPORT;
+inline constexpr auto SQLITE_VTAB_DIRECTONLY = mwrap_sqlite3_capture::value_SQLITE_VTAB_DIRECTONLY;
+inline constexpr auto SQLITE_VTAB_INNOCUOUS = mwrap_sqlite3_capture::value_SQLITE_VTAB_INNOCUOUS;
+inline constexpr auto SQLITE_VTAB_USES_ALL_SCHEMAS = mwrap_sqlite3_capture::value_SQLITE_VTAB_USES_ALL_SCHEMAS;
+inline constexpr auto SQLITE_WARNING = mwrap_sqlite3_capture::value_SQLITE_WARNING;
+inline constexpr auto SQLITE_WARNING_AUTOINDEX = mwrap_sqlite3_capture::value_SQLITE_WARNING_AUTOINDEX;
+inline constexpr auto SQLITE_WIN32_DATA_DIRECTORY_TYPE = mwrap_sqlite3_capture::value_SQLITE_WIN32_DATA_DIRECTORY_TYPE;
+inline constexpr auto SQLITE_WIN32_TEMP_DIRECTORY_TYPE = mwrap_sqlite3_capture::value_SQLITE_WIN32_TEMP_DIRECTORY_TYPE;
+}  // namespace sunrisepeak::mwrap::sqlite3::macros

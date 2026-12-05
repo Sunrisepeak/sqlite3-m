@@ -1,0 +1,39 @@
+# Module wrapper; upstream API preserved. Policy: the mwrap specification
+# (https://github.com/mcpplibs/mwrap/blob/main/spec/mwrap.md).
+[package]
+namespace   = "sunrisepeak.mwrap"
+name        = "sqlite3"
+version     = "3.45.3"
+description = "sqlite3-m: SQLite 3.45.3 as a C++23 module (import sunrisepeak.mwrap.sqlite3;) over compat.sqlite3, with the constants of sqlite3.h as C++ constants"
+license     = "Apache-2.0"
+authors     = ["Sunrisepeak"]
+repo        = "https://github.com/Sunrisepeak/sqlite3-m"
+platforms   = ["linux", "macos", "windows"]
+
+[targets.sqlite3]
+kind = "lib"
+
+[build]
+sources = ["src/*.cppm"]
+
+[dependencies]
+compat.sqlite3 = "3.45.3"
+
+[package.metadata.mwrap]
+upstream-version = "3.45.3"
+
+[[runtime.deploy]]
+from = "LICENSE"
+to   = "licenses/sqlite3"
+
+[[runtime.deploy]]
+from = "NOTICE"
+to   = "licenses/sqlite3"
+
+[[runtime.deploy]]
+from = "upstream/sqlite3/LICENSE.md"
+to   = "licenses/sqlite3/upstream/sqlite3"
+
+[[runtime.deploy]]
+from = "upstream/sqlite3/README.md"
+to   = "licenses/sqlite3/upstream/sqlite3"

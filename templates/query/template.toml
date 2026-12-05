@@ -1,0 +1,4 @@
+[template]
+description  = "Create a table in an in-memory SQLite database and query it with import sunrisepeak.mwrap.sqlite3"
+default      = true
+post_message = "Run `mcpp run`."
