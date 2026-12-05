@@ -1,8 +1,8 @@
 // A database in memory: create, insert with bound parameters, query, through the module.
-import sunrisepeak.mwrap.sqlite3;
-
 #include <cstring>
 #include <string>
+
+import sunrisepeak.mwrap.sqlite3;
 
 namespace macros = sunrisepeak::mwrap::sqlite3::macros;
 

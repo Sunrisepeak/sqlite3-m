@@ -1,7 +1,7 @@
 // The constants of <sqlite3.h> under sunrisepeak::mwrap::sqlite3::macros.
-import sunrisepeak.mwrap.sqlite3;
-
 #include <cstring>
+
+import sunrisepeak.mwrap.sqlite3;
 
 namespace macros = sunrisepeak::mwrap::sqlite3::macros;
 
